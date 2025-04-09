@@ -1,5 +1,6 @@
-import { headerContainer, headerContainertoNumber, imageLogogContainer, logoTextHeader, numberTextHeader, textHeader, textHeaderContainer } from "../../shared/styles/header.css";
+import { burgerMenuAdaptive, headerContainer, headerContainertoNumber, headerMediaLogo, imageLogogContainer, logoTextHeader, numberTextHeader, textHeader, textHeaderContainer } from "../../shared/styles/header.css";
 import headerLogo from "../../assets/headerLogo.svg"
+import burgerMenu from "../../assets/burgerMenu.svg"
 import { LanguageSwitcher } from '../languageSwitcher/languageSwitcher';
 import { useTranslation } from 'react-i18next';
 
@@ -8,7 +9,7 @@ export const Header = () => {
   return (
   <div className={headerContainer}>
     <div className={imageLogogContainer}>
-   <img src={headerLogo} alt="Логотип" />
+   <img className={headerMediaLogo} src={headerLogo} alt="Логотип" />
     <div className={logoTextHeader}>ЭльКонТранс Плюс</div>
     </div>
     <div className={textHeaderContainer}>
@@ -22,6 +23,9 @@ export const Header = () => {
     <div className={numberTextHeader}>+375 (44) 535-00-52</div>
     <div>
       <LanguageSwitcher />
+    </div>
+    <div className={burgerMenuAdaptive}>
+    <img className={burgerMenu} src={burgerMenu} alt="Меню" />
     </div>
     </div>
   </div>
