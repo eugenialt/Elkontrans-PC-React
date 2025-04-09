@@ -1,7 +1,7 @@
 import { style } from "@vanilla-extract/css";
 
 export const headerContainer = style({
-    padding: "53px 96px 50px 96px",
+    padding: "40px 96px 45px 96px",
     display: "flex",
     justifyContent:"space-between"
 })
@@ -9,7 +9,10 @@ export const headerContainer = style({
 export const textHeader = style({
     fontWeight:400,
     fontSize:14,
-    cursor:"pointer"
+    cursor:"pointer",
+    ':hover': {
+        fontWeight:600,
+    }
 })
 
 export const logoTextHeader = style({
@@ -21,7 +24,7 @@ export const logoTextHeader = style({
 
 export const textHeaderContainer = style({
     display: "flex",
-    gap:64,
+    gap:48,
 })
 
 export const numberTextHeader = style({
@@ -32,6 +35,13 @@ export const numberTextHeader = style({
 
 export const imageLogogContainer = style({
     display:"flex",
+    alignContent:'center',
     gap:3,
     flexWrap:"wrap"
+})
+
+export const headerContainertoNumber = style({
+    display: "flex",
+    justifyContent:"space-between",
+    gap:30,
 })
