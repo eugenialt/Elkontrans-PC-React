@@ -13,7 +13,7 @@ export const firstSectionContainer = style({
 });
 
 export const bigText = style({
-  padding: " 160px 45px 32px 58px",
+  padding: " 160px 40px 32px 58px",
   fontSize: 46,
   fontWeight: 500,
 });
@@ -25,7 +25,7 @@ export const blueColor = style({
 });
 
 export const containerToblockGrayFirsSection = style({
-    padding:'0 58px 32px 58px',
+    padding:'0 56px',
     display: "flex",
   alignItems: "center",
   flexWrap: "wrap",
@@ -41,6 +41,7 @@ export const blockGrayFirsSection = style({
     alignItems:"center",
     justifyContent: "center",   
     textAlign: "center",        
+    marginBottom:32,
      
 });
 
