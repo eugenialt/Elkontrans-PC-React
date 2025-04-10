@@ -6,26 +6,40 @@ import {
   bigText,
   blockGrayFirsSection,
   blueColor,
+  card,
+  cardContent,
   cardHovered,
+  cardNumber,
   cards,
   cardsNumber,
   cardsNumberHovered,
   cardsText,
   cardsTextHoverd,
+  cardText,
+  cardWide,
+  cardWithImage,
   containerToblockGrayFirsSection,
   firstBlockSection,
   firstSectionContainer,
+  fourSectionServices,
+  fourSectionServicesContainerLittle,
+  fourSectionServicesContainerMain,
+  grid,
   homeSecondSection,
   homeSection,
   imageContainer,
+  linkTextName,
   overlayBox,
   overlayText,
   overlayTitle,
   secondBlockSection,
   sectionThirdCards,
   textGray,
+  textNameFirst,
+  textSection,
 } from "../shared/styles/homeStyles.css";
 import { useState } from "react";
+// import servisecImage from "../assets/home/first services.png"
 
 const cardsData = [
   {
@@ -39,6 +53,26 @@ const cardsData = [
   {
     number: "03",
     text: "Оперативная работа с гарантией качества на всех этапах",
+  },
+];
+
+const services = [
+  {
+    id: "01",
+    title: "Таможенное оформление и сопровождение",
+    image: "",
+  },
+  {
+    id: "02",
+    title: "Контроль и проверки",
+  },
+  {
+    id: "03",
+    title: "Логистика и складирование",
+  },
+  {
+    id: "04",
+    title: "Сертификация и дополнительные сборы",
   },
 ];
 
@@ -123,6 +157,56 @@ export const HomePage: React.FC = () => {
           })}
         </div>
       </section>
+
+      <section className={fourSectionServices}>
+        <div className={fourSectionServicesContainerMain}>
+          <div className={fourSectionServicesContainerLittle}>
+            <div className={textNameFirst}>Услуги</div>
+            <div className={linkTextName}>Узнать подробнее</div>
+          </div>
+          <div className={textSection}>
+            Мы предоставляем полный спектр таможенных услуг — от оформления и
+            контроля до логистики и сертификации. Работайте спокойно, а всю
+            бюрократию мы берём на себя.
+          </div>
+        </div>
+
+        <div className={grid}>
+          {services.map((service, index) => {
+            const isWide = index === 0 || index === 3;
+            const isImageCard = index === 0;
+
+            return (
+              <div
+                key={service.id}
+                className={`${card} ${isWide ? cardWide : ""} ${
+                  isImageCard ? cardWithImage : ""
+                }`}
+                style={
+                  isImageCard
+                    ? { backgroundImage: `url(${service.image})` }
+                    : {}
+                }
+              >
+                <div className={cardContent}>
+                  <span className={cardNumber}>{service.id}</span>
+                  <div className={cardText}>{service.title}</div>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </section>
+
+      <section className={fourSectionServices}>
+        <div className={fourSectionServicesContainerMain}>
+          <div className={fourSectionServicesContainerLittle}>
+            <div className={textNameFirst}>Таможенный калькулятор</div>
+            <div className={linkTextName}>Рассчитайте стоимость растаможки</div>
+          </div>
+
+        </div>
+        </section>
     </>
   );
 };

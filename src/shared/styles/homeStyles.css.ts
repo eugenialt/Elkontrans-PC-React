@@ -116,10 +116,10 @@ export const overlayText = style({
   fontWeight: 300,
 });
 
-// Третья секция 
+// Третья секция
 
 export const sectionThirdCards = style({
-  padding: "0 96px",
+  padding: "0 96px 127px 96px",
 });
 
 export const blocksContainerCards = style({});
@@ -143,12 +143,12 @@ export const cards = style({
   justifyContent: "center",
   alignItems: "center",
   textAlign: "center",
-  transition: 'background-color 0.3s ease',
+  transition: "background-color 0.3s ease",
 });
 
 // Модификатор "hover" для карточки
 export const cardHovered = style({
-  backgroundColor: '#1B18CB',
+  backgroundColor: "#1B18CB",
 });
 
 export const cardsNumber = style({
@@ -156,14 +156,99 @@ export const cardsNumber = style({
   fontWeight: 500,
   color: "transparent",
   WebkitTextStroke: "2px #1B18CB",
-  transition: 'color 0.3s ease, -webkit-text-stroke 0.3s ease',
+  transition: "color 0.3s ease, -webkit-text-stroke 0.3s ease",
 });
 
 // Альтернативный стиль цифры при наведении
 export const cardsNumberHovered = style({
-  WebkitTextStroke: '2px #FFFFFF',
+  WebkitTextStroke: "2px #FFFFFF",
 });
 
 export const cardsTextHoverd = style({
-  color:"white",
-})
+  color: "white",
+});
+
+// Четвёртая секция -- услуги
+
+export const fourSectionServices = style({
+  padding: "0 96px 125px 96px",
+});
+export const fourSectionServicesContainerMain = style({
+  display: "flex",
+  gap: 290,
+  padding: "0 0 72px",
+  alignItems:"flex-start"
+});
+export const fourSectionServicesContainerLittle = style({
+  display: "flex",
+  justifyContent: "center",
+  flexDirection: "column",
+});
+
+export const textNameFirst = style({
+  fontSize: 30,
+  fontWeight: 500,
+});
+
+export const linkTextName = style({
+  fontSize: 14,
+  fontWeight: 400,
+  color: "#828282",
+  whiteSpace: "nowrap",
+});
+
+export const textSection = style({
+  fontSize: 20,
+  fontWeight: 300,
+  color: "#1F1F1F",
+});
+
+export const grid = style({
+  display: "grid",
+  gridTemplateColumns: "repeat(3, 280px)",
+  gap: "16px",
+  padding: "0 0 0 360px",
+});
+
+export const cardWide = style({
+  gridColumn: "span 2",
+});
+
+export const card = style({
+  border: "1px solid #e0e0e0",
+  borderRadius: "16px",
+  padding: "24px 25px",
+  minHeight: "140px",
+  backgroundColor: "#fff",
+  display: "flex",
+  flexDirection: "column",
+});
+
+export const cardWithImage = style({
+  gridColumn: "span 2",
+  backgroundSize: "cover",
+  backgroundPosition: "center",
+  color: "white",
+});
+
+export const cardContent = style({
+  position: "relative",
+  zIndex: 1,
+});
+
+export const cardNumber = style({
+  fontSize: "36px",
+  fontWeight: 500,
+  color: "#2b2bff",
+  fontFamily:"Unbounded"
+});
+
+export const cardText = style({
+  fontSize: "20px",
+  fontWeight: 500,
+  color: "inherit",
+  margin:"100px 0 0 0",
+   fontFamily:"Unbounded"
+});
+
+// Пятая секция Таможенный калькулятор
