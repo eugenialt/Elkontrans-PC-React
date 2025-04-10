@@ -1,5 +1,11 @@
 import { FC } from 'react';
+import { YMaps, Map, Placemark } from 'react-yandex-maps';
 import * as styles from '../../shared/styles/contactsSection.css';
+
+const mapState = {
+  center: [53.918531, 27.583324], // Минск, улица Тимирязева, 114
+  zoom: 16,
+};
 
 export const ContactsSection: FC = () => {
   return (
@@ -13,13 +19,21 @@ export const ContactsSection: FC = () => {
       </div>
 
       <div className={styles.map}>
-        <iframe
-          src="https://yandex.ru/map-widget/v1/?um=constructor%3A9bff2d62e22c1bfc5fa4c99b2f4325e01d35e7e10b479d8825ec3ef67f40ab71&amp;source=constructor"
-          width="100%"
-          height="100%"
-          frameBorder="0"
-          allowFullScreen
-        ></iframe>
+        <YMaps>
+          <Map defaultState={mapState} width="100%" height="400px">
+            <Placemark 
+              geometry={mapState.center} 
+              properties={{ 
+                hintContent: "Наш адрес", 
+                balloonContent: "г. Минск, улица Тимирязева, 114"
+              }} 
+              options={{ 
+                draggable: false 
+              }}
+              onClick={() => window.open("https://yandex.ru/maps/?text=Минск, улица Тимирязева, 114", "_blank")}
+            />
+          </Map>
+        </YMaps>
       </div>
     </section>
   );
