@@ -177,7 +177,7 @@ export const fourSectionServicesContainerMain = style({
   display: "flex",
   gap: 290,
   padding: "0 0 72px",
-  alignItems:"flex-start"
+  alignItems: "flex-start",
 });
 export const fourSectionServicesContainerLittle = style({
   display: "flex",
@@ -240,15 +240,146 @@ export const cardNumber = style({
   fontSize: "36px",
   fontWeight: 500,
   color: "#2b2bff",
-  fontFamily:"Unbounded"
+  fontFamily: "Unbounded",
 });
 
 export const cardText = style({
   fontSize: "20px",
   fontWeight: 500,
   color: "inherit",
-  margin:"100px 0 0 0",
-   fontFamily:"Unbounded"
+  margin: "100px 0 0 0",
+  fontFamily: "Unbounded",
 });
 
-// Пятая секция Таможенный калькулятор
+// Шестая секция отзывы
+
+export const wrapper = style({
+  overflow: "hidden",
+  position: "relative",
+  padding: " 0 96px 125px 96px",
+  backgroundColor: "#F5F5F5",
+});
+
+export const heading = style({
+  color: "#001AFF",
+  fontWeight: 500,
+  fontSize: 30,
+  padding: "116px 0px 66px 0px",
+});
+
+export const list = style({
+  display: "flex",
+  transition: "transform 0.3s ease",
+});
+
+export const cardnew = style({
+  backgroundColor: '#fff',
+  borderRadius:20,
+  padding: '47px 36px',
+  width:300,
+  height:350,
+  flexShrink: 0,
+  display: 'flex',
+  flexDirection: 'column',
+  justifyContent: 'space-around',
+  margin:"0 20px 0 0"
+});
+
+export const name = style({
+  fontWeight: 500,
+  fontSize: '30px',
+  fontFamily:"Unbounded",
+  marginBottom: '2px',
+});
+
+export const location = style({
+  fontSize: '14px',
+  color: '#828282',
+  fontWeight:400,
+});
+
+export const rating = style({
+  display: 'flex',
+  justifyContent: 'space-between',
+  alignItems: 'center',
+  fontWeight:38,
+});
+
+export const ratingValue = style({
+  display: 'flex',
+  alignItems: 'center',
+  gap: '6px',
+  fontWeight: 500,
+  fontSize: '20px',
+  color: '#1F1F1F',
+  fontFamily:"Unbounded"
+});
+
+export const ratingTime = style({
+  fontSize: '14px',
+  fontWeight: 400,
+  color: '#828282',
+});
+
+export const text = style({
+  fontSize: '20px',
+  fontWeight: 300,
+  color: '#1F1F1F ',
+  fontFamily:"Moderustic",
+});
+
+
+export const navButtons = style({
+  display: "flex",
+  gap:12,
+});
+
+export const arrowButton = style({
+  width: "56px",
+  height: "56px",
+  borderRadius: "50%",
+  display: "flex",
+  alignItems: "center",
+  justifyContent: "center",
+  border: "1px solid #828282",
+  background: "transparent",
+  color: "#828282",
+  cursor: "pointer",
+  fontSize:28,
+});
+
+export const arrowNext = style([
+  arrowButton,
+  {
+    background: "#001AFF",
+    color: "#fff",
+  },
+]);
+
+export const headerRow = style({
+  display: "flex",
+  justifyContent: "space-between",
+  alignItems: "flex-end",
+  marginBottom: "24px",
+});
+export const ratingLeft = style({
+  display: 'flex',
+  alignItems: 'center',
+  gap: '6px',
+});
+
+export const firstWrapp = style({
+  display:"flex",
+  justifyContent:"space-between"
+});
+
+export const secondWrapp = style({
+  
+});
+
+export const thirdWrapp = style({
+  display:"flex",
+  flexDirection:"column",
+  justifyContent:"center",
+  alignItems:"center",
+});

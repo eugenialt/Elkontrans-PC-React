@@ -1,7 +1,10 @@
 import React from "react";
 // import { useTranslation } from "react-i18next";
 import secondBlockFoto from "../assets/home/secondBlockImage.png";
+import { CustomsCalculator } from "../components/CustomsCalculator/CustomsCalculator";
 import {
+  arrowButton,
+  arrowNext,
   bigButton,
   bigText,
   blockGrayFirsSection,
@@ -9,6 +12,7 @@ import {
   card,
   cardContent,
   cardHovered,
+  cardnew,
   cardNumber,
   cards,
   cardsNumber,
@@ -21,25 +25,40 @@ import {
   containerToblockGrayFirsSection,
   firstBlockSection,
   firstSectionContainer,
+  firstWrapp,
   fourSectionServices,
   fourSectionServicesContainerLittle,
   fourSectionServicesContainerMain,
   grid,
+  headerRow,
+  heading,
   homeSecondSection,
   homeSection,
   imageContainer,
   linkTextName,
+  list,
+  location,
+  name,
+  navButtons,
   overlayBox,
   overlayText,
   overlayTitle,
+  rating,
+  ratingLeft,
+  ratingTime,
+  ratingValue,
   secondBlockSection,
+  secondWrapp,
   sectionThirdCards,
+  text,
   textGray,
   textNameFirst,
   textSection,
+  thirdWrapp,
+  wrapper,
 } from "../shared/styles/homeStyles.css";
 import { useState } from "react";
-// import servisecImage from "../assets/home/first services.png"
+import { ContactsSection } from "../components/ContactsSection/ContactsSection";
 
 const cardsData = [
   {
@@ -76,8 +95,53 @@ const services = [
   },
 ];
 
+const reviews = [
+  {
+    name: "Анна",
+    location: "Минск",
+    rating: 5.0,
+    time: "5 часов",
+    city: "минск",
+    text: "Потрясающий сервис! Все вопросы по оформлению таможенной документации были решены оперативно и профессионально. Сотрудники компании действительно знают своё дело.",
+  },
+  {
+    name: "Виктор",
+    location: "Гомель",
+    rating: 4.0,
+    time: "1 день",
+    city: "минск",
+    text: "Четкая работа, минимум бумажной волокиты, всегда помогают с оформлением сложных грузов. Цены адекватные, сроки соблюдают.",
+  },
+  {
+    name: "Елена",
+    location: "Брест",
+    rating: 5.0,
+    time: "3 дня",
+    city: "минск",
+    text: "Я впечатлена уровнем компетентности команды! Отличная консультация по всем вопросам и своевременная помощь. Рекомендую!",
+  },
+  {
+    name: "Алексей",
+    location: "Витебск",
+    rating: 5.0,
+    time: "2 дня",
+    city: "минск",
+    text: "Услуги были оказаны на высшем уровне: документы оформили быстро, без лишней волокиты. Очень доволен сотрудничеством.",
+  },
+];
+
 export const HomePage: React.FC = () => {
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
+
+  const [index, setIndex] = useState(0);
+
+  const next = () => {
+    setIndex((prev) => (prev + 1 < reviews.length ? prev + 1 : prev));
+  };
+
+  const prev = () => {
+    setIndex((prev) => (prev - 1 >= 0 ? prev - 1 : prev));
+  };
 
   return (
     <>
@@ -199,14 +263,52 @@ export const HomePage: React.FC = () => {
       </section>
 
       <section className={fourSectionServices}>
-        <div className={fourSectionServicesContainerMain}>
-          <div className={fourSectionServicesContainerLittle}>
-            <div className={textNameFirst}>Таможенный калькулятор</div>
-            <div className={linkTextName}>Рассчитайте стоимость растаможки</div>
-          </div>
+        <CustomsCalculator />
+      </section>
 
+      <div className={wrapper}>
+        <div className={headerRow}>
+          <div className={heading}>Отзывы о нас</div>
+          <div className={navButtons}>
+            <button className={arrowButton} onClick={prev}>
+              ←
+            </button>
+            <button className={arrowNext} onClick={next}>
+              →
+            </button>
+          </div>
         </div>
-        </section>
+        <div
+          className={list}
+          style={{ transform: `translateX(-${index * 296}px)` }} // 280px card + 16px gap
+        >
+          {reviews.map((review, i) => (
+           <div className={cardnew} key={i}>
+            <div className={firstWrapp}>
+              <div className={secondWrapp}>
+           <div className={name}>{review.name}</div>
+           <div className={location}>{review.city}</div>
+           </div>
+         <div className={thirdWrapp}>
+           <div className={rating}>
+             <div className={ratingLeft}>
+               <span className={rating}>★</span>
+               <span className={ratingValue}>{review.rating.toFixed(1)}</span>
+             </div>
+             </div>
+             <span className={ratingTime}>{review.time}</span>
+           </div>
+           </div>
+         
+           <div className={text}>{review.text}</div>
+         </div>
+          ))}
+        </div>
+      </div>
+
+      <section>
+        <ContactsSection />
+      </section>
     </>
   );
 };
