@@ -282,31 +282,33 @@ export const HomePage: React.FC = () => {
           style={{ transform: `translateX(-${index * 296}px)` }} // 280px card + 16px gap
         >
           {reviews.map((review, i) => (
-           <div className={cardnew} key={i}>
-            <div className={firstWrapp}>
-              <div className={secondWrapp}>
-           <div className={name}>{review.name}</div>
-           <div className={location}>{review.city}</div>
-           </div>
-         <div className={thirdWrapp}>
-           <div className={rating}>
-             <div className={ratingLeft}>
-               <span className={rating}>★</span>
-               <span className={ratingValue}>{review.rating.toFixed(1)}</span>
-             </div>
-             </div>
-             <span className={ratingTime}>{review.time}</span>
-           </div>
-           </div>
-         
-           <div className={text}>{review.text}</div>
-         </div>
+            <div className={cardnew} key={i}>
+              <div className={firstWrapp}>
+                <div className={secondWrapp}>
+                  <div className={name}>{review.name}</div>
+                  <div className={location}>{review.city}</div>
+                </div>
+                <div className={thirdWrapp}>
+                  <div className={rating}>
+                    <div className={ratingLeft}>
+                      <span className={rating}>★</span>
+                      <span className={ratingValue}>
+                        {review.rating.toFixed(1)}
+                      </span>
+                    </div>
+                  </div>
+                  <span className={ratingTime}>{review.time}</span>
+                </div>
+              </div>
+
+              <div className={text}>{review.text}</div>
+            </div>
           ))}
         </div>
       </div>
 
       <section>
-       <ContactsSection />
+        <ContactsSection />
       </section>
     </>
   );
