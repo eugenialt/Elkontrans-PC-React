@@ -58,7 +58,7 @@ import {
   wrapper,
 } from "../shared/styles/homeStyles.css";
 import { useState } from "react";
-
+import { ContactsSection } from "../components/ContactsSection/ContactsSection";
 const cardsData = [
   {
     number: "01",
@@ -306,7 +306,7 @@ export const HomePage: React.FC = () => {
       </div>
 
       <section>
-       
+       <ContactsSection />
       </section>
     </>
   );
