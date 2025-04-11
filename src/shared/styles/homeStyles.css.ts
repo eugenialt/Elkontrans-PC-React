@@ -75,6 +75,11 @@ export const blockGrayFirsSection = style({
   justifyContent: "center",
   textAlign: "center",
   marginBottom: 32,
+  "@media": {
+    "screen and (max-width: 768px)": {
+      marginBottom: 15,
+    },
+  },
 });
 
 export const textGray = style({
