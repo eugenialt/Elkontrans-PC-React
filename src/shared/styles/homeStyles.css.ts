@@ -3,6 +3,11 @@ import sectionSecondBackground from "../../assets/home/secondSectionBlock.png";
 
 export const homeSection = style({
   padding: "0 96px 47px 96px",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      padding: "0 16px 32px 16px",
+    },
+  },
 });
 
 export const firstSectionContainer = style({
@@ -11,14 +16,34 @@ export const firstSectionContainer = style({
   justifyContent: "space-between",
   gap: "18px",
   flexWrap: "wrap",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      gap: "12px",
+    },
+  },
 });
+
+export const secondBlockFotoFirst = style({
+  "@media": {
+    "screen and (max-width: 768px)": {
+      height: 378,
+      width: 350,
+    },
+  },
+})
 
 export const bigText = style({
-  padding: " 160px 40px 32px 58px",
+  padding: "160px 40px 32px 58px",
   fontSize: 46,
   fontWeight: 500,
+  "@media": {
+    "screen and (max-width: 768px)": {
+      fontSize: 24,
+      padding: "64px 16px 24px 16px",
+      textAlign: "center",
+    },
+  },
 });
-
 export const blueColor = style({
   color: "blue",
   padding: 0,
@@ -31,6 +56,13 @@ export const containerToblockGrayFirsSection = style({
   alignItems: "center",
   flexWrap: "wrap",
   gap: 15,
+  "@media": {
+    "screen and (max-width: 768px)": {
+      flexDirection: "column",
+      padding: "0 16px",
+      gap: 10,
+    },
+  },
 });
 
 export const blockGrayFirsSection = style({
@@ -49,6 +81,12 @@ export const textGray = style({
   fontSize: 14,
   color: "#828282",
   margin: "20px 30px",
+
+  "@media": {
+    "screen and (max-width: 768px)": {
+      fontSize:12,
+    },
+  },
 });
 
 export const bigButton = style({
@@ -60,6 +98,13 @@ export const bigButton = style({
   fontFamily: "Moderustic, sans-serif",
   borderRadius: 100,
   borderColor: "transparent",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      width:186,
+      height:33,
+      fontSize:14,
+    },
+  },
 });
 
 export const firstBlockSection = style({
@@ -72,15 +117,22 @@ export const firstBlockSection = style({
   flexDirection: "column",
 });
 
-export const secondBlockSection = style({});
+export const secondBlockSection = style({
+});
 
 // homeSecondSection -- вторая секция
 
 export const homeSecondSection = style({
   padding: "0 96px 45px 96px",
+  "@media": {
+    "screen and (max-width: 768px)": {
+     padding:"0 0 44px 0"
+    },
+  },
 });
 
-export const homeSecondSectionContainer = style({});
+export const homeSecondSectionContainer = style({
+});
 export const imageContainer = style({
   position: "relative",
   width: "100%",
@@ -90,6 +142,13 @@ export const imageContainer = style({
   backgroundPosition: "center",
   borderRadius: "16px",
   overflow: "hidden",
+
+  "@media": {
+    "screen and (max-width: 768px)": {
+     
+      height:415,
+    },
+  },
 });
 
 export const overlayBox = style({
@@ -104,23 +163,56 @@ export const overlayBox = style({
   borderRadius: "24px",
   backdropFilter: "blur(2 px)",
   WebkitBackdropFilter: "blur(10px)",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      padding:24,
+      width:"80%",
+    },
+  },
 });
 
 export const overlayTitle = style({
   fontSize: 30,
   fontWeight: 500,
+  "@media": {
+    "screen and (max-width: 768px)": {
+      fontSize:20,
+    },
+  },
+  
 });
 
 export const overlayText = style({
   fontSize: 20,
   fontWeight: 300,
+  "@media": {
+    "screen and (max-width: 768px)": {
+      fontSize:14,
+    },
+  },
 });
 
 // Третья секция
 
 export const sectionThirdCards = style({
   padding: "0 96px 127px 96px",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      padding:0,
+    },
+  },
 });
+
+export const sectionThirdCardsStyle= style({
+  display: "flex",
+   gap: "20px" ,
+   "@media": {
+    "screen and (max-width: 768px)": {
+      display:"block",
+      
+    },
+  },
+})
 
 export const blocksContainerCards = style({});
 
@@ -130,6 +222,12 @@ export const cardsText = style({
   fontWeight: 300,
   fontFamily: "Moderustic",
   padding: "0 47px",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      fontSize:16,
+      padding:"0 19px"
+    },
+  },
 });
 
 export const cards = style({
@@ -144,6 +242,12 @@ export const cards = style({
   alignItems: "center",
   textAlign: "center",
   transition: "background-color 0.3s ease",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      marginBottom:24, 
+      width:"100%", 
+    },
+  },
 });
 
 // Модификатор "hover" для карточки
@@ -157,6 +261,11 @@ export const cardsNumber = style({
   color: "transparent",
   WebkitTextStroke: "2px #1B18CB",
   transition: "color 0.3s ease, -webkit-text-stroke 0.3s ease",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      fontSize:48,
+    },
+  },
 });
 
 // Альтернативный стиль цифры при наведении
@@ -172,12 +281,22 @@ export const cardsTextHoverd = style({
 
 export const fourSectionServices = style({
   padding: "0 96px 125px 96px",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      padding: "0 20px"
+    },
+  },
 });
 export const fourSectionServicesContainerMain = style({
   display: "flex",
   gap: 290,
   padding: "0 0 72px",
   alignItems: "flex-start",
+  "@media": {
+    "screen and (max-width: 768px)": {
+     padding:"0 0 44px"
+    },
+  },
 });
 export const fourSectionServicesContainerLittle = style({
   display: "flex",
@@ -188,6 +307,12 @@ export const fourSectionServicesContainerLittle = style({
 export const textNameFirst = style({
   fontSize: 30,
   fontWeight: 500,
+
+  "@media": {
+    "screen and (max-width: 768px)": {
+      fontSize:20,
+    },
+  },
 });
 
 export const linkTextName = style({
@@ -195,12 +320,23 @@ export const linkTextName = style({
   fontWeight: 400,
   color: "#828282",
   whiteSpace: "nowrap",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      display:"none"
+    },
+  },
 });
 
 export const textSection = style({
   fontSize: 20,
   fontWeight: 300,
   color: "#1F1F1F",
+
+  "@media": {
+    "screen and (max-width: 768px)": {
+     display:"none",
+    },
+  },
 });
 
 export const grid = style({
@@ -208,6 +344,13 @@ export const grid = style({
   gridTemplateColumns: "repeat(3, 280px)",
   gap: "16px",
   padding: "0 0 0 360px",
+
+  "@media": {
+    "screen and (max-width: 768px)": {
+     display:"block",
+     padding:0, 
+    },
+  },
 });
 
 export const cardWide = style({
@@ -222,6 +365,12 @@ export const card = style({
   backgroundColor: "#fff",
   display: "flex",
   flexDirection: "column",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      padding:12,
+      marginBottom:12,  
+    },
+  },
 });
 
 export const cardWithImage = style({
@@ -241,6 +390,11 @@ export const cardNumber = style({
   fontWeight: 500,
   color: "#2b2bff",
   fontFamily: "Unbounded",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      fontSize: "20px",
+    },
+  },
 });
 
 export const cardText = style({
@@ -249,6 +403,12 @@ export const cardText = style({
   color: "inherit",
   margin: "100px 0 0 0",
   fontFamily: "Unbounded",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      marginTop:57, 
+      fontSize: "14px",
+    },
+  },
 });
 
 // Шестая секция отзывы
@@ -258,6 +418,12 @@ export const wrapper = style({
   position: "relative",
   padding: " 0 96px 125px 96px",
   backgroundColor: "#F5F5F5",
+
+  "@media": {
+    "screen and (max-width: 768px)": {
+      padding:"24px 20px"
+    },
+  },
 });
 
 export const heading = style({
@@ -265,6 +431,12 @@ export const heading = style({
   fontWeight: 500,
   fontSize: 30,
   padding: "116px 0px 66px 0px",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      padding:"0  ",
+      fontSize:20,
+    },
+  },
 });
 
 export const list = style({
@@ -273,65 +445,97 @@ export const list = style({
 });
 
 export const cardnew = style({
-  backgroundColor: '#fff',
-  borderRadius:20,
-  padding: '47px 36px',
-  width:300,
-  height:350,
+  backgroundColor: "#fff",
+  borderRadius: 20,
+  padding: "47px 36px",
+  width: 300,
+  height: 350,
   flexShrink: 0,
-  display: 'flex',
-  flexDirection: 'column',
-  justifyContent: 'space-around',
-  margin:"0 20px 0 0"
+  display: "flex",
+  flexDirection: "column",
+  justifyContent: "space-around",
+  margin: "0 20px 0 0",
+
+  "@media": {
+    "screen and (max-width: 768px)": {
+      padding:12,
+      width:160,
+      height:198,
+    },
+  },
 });
 
 export const name = style({
   fontWeight: 500,
-  fontSize: '30px',
-  fontFamily:"Unbounded",
-  marginBottom: '2px',
+  fontSize: "30px",
+  fontFamily: "Unbounded",
+  marginBottom: "2px",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      fontSize:14,
+    },
+  },
 });
 
 export const location = style({
-  fontSize: '14px',
-  color: '#828282',
-  fontWeight:400,
+  fontSize: "14px",
+  color: "#828282",
+  fontWeight: 400,
+  "@media": {
+    "screen and (max-width: 768px)": {
+      fontSize:10,  
+    },
+  },
 });
 
 export const rating = style({
-  display: 'flex',
-  justifyContent: 'space-between',
-  alignItems: 'center',
-  fontWeight:38,
+  display: "flex",
+  justifyContent: "space-between",
+  alignItems: "center",
+  fontWeight: 38,
 });
 
 export const ratingValue = style({
-  display: 'flex',
-  alignItems: 'center',
-  gap: '6px',
+  display: "flex",
+  alignItems: "center",
+  gap: "6px",
   fontWeight: 500,
-  fontSize: '20px',
-  color: '#1F1F1F',
-  fontFamily:"Unbounded"
+  fontSize: "20px",
+  color: "#1F1F1F",
+  fontFamily: "Unbounded",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      fontSize:14,
+    },
+  },
 });
 
 export const ratingTime = style({
-  fontSize: '14px',
+  fontSize: "14px",
   fontWeight: 400,
-  color: '#828282',
+  color: "#828282",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      fontSize:10,
+    },
+  },
 });
 
 export const text = style({
-  fontSize: '20px',
+  fontSize: "20px",
   fontWeight: 300,
-  color: '#1F1F1F ',
-  fontFamily:"Moderustic",
+  color: "#1F1F1F ",
+  fontFamily: "Moderustic",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      fontSize:10,
+    },
+  },
 });
-
 
 export const navButtons = style({
   display: "flex",
-  gap:12,
+  gap: 12,
 });
 
 export const arrowButton = style({
@@ -345,7 +549,14 @@ export const arrowButton = style({
   background: "transparent",
   color: "#828282",
   cursor: "pointer",
-  fontSize:28,
+  fontSize: 28,
+  "@media": {
+    "screen and (max-width: 768px)": {
+      fontSize:11,
+      width:28,
+      height:28,
+    },
+  },
 });
 
 export const arrowNext = style([
@@ -363,23 +574,21 @@ export const headerRow = style({
   marginBottom: "24px",
 });
 export const ratingLeft = style({
-  display: 'flex',
-  alignItems: 'center',
-  gap: '6px',
+  display: "flex",
+  alignItems: "center",
+  gap: "6px",
 });
 
 export const firstWrapp = style({
-  display:"flex",
-  justifyContent:"space-between"
+  display: "flex",
+  justifyContent: "space-between",
 });
 
-export const secondWrapp = style({
-  
-});
+export const secondWrapp = style({});
 
 export const thirdWrapp = style({
-  display:"flex",
-  flexDirection:"column",
-  justifyContent:"center",
-  alignItems:"center",
+  display: "flex",
+  flexDirection: "column",
+  justifyContent: "center",
+  alignItems: "center",
 });

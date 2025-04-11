@@ -14,6 +14,13 @@ export const Footer = () => {
           </span>
           <span className={styles.logoText}>ЭльКонТранс Плюс</span>
         </div>
+        <ul className={styles.mobilelist}>
+              <li>Главная</li>
+              <li>Услуги</li>
+              <li>О нас</li>
+              <li>Контакты</li>
+              <li>Калькулятор</li>
+            </ul>
         <div className={styles.privacy}>Политика конфиденциальности</div>
         <div className={styles.company}>ЧТУП «ЭльКонТранс плюс»</div>
       </div>
@@ -34,6 +41,11 @@ export const Footer = () => {
           <div className={styles.column}>
             <div className={styles.columnTitle}>Контакты</div>
             <ul className={styles.list}>
+              <li>Тел.: +375 (44) 535-00-52</li>
+              <li>Почта: elcontransplus@gmail.com</li>
+              <li>УНП: 590723106</li>
+            </ul>
+            <ul className={styles.mobilelistgray}>
               <li>Тел.: +375 (44) 535-00-52</li>
               <li>Почта: elcontransplus@gmail.com</li>
               <li>УНП: 590723106</li>

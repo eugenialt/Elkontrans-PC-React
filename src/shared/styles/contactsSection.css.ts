@@ -5,6 +5,12 @@ export const wrapper = style({
   justifyContent: "space-between",
   alignItems: "center",
   padding: "44px 96px",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      display:"block",
+      padding:"34px 20px"
+    },
+  },
 });
 
 export const info = style({
@@ -18,6 +24,11 @@ export const title = style({
   fontWeight: 500,
   color: "#1B18CB",
   marginBottom: "20px",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      fontSize:20,
+    },
+  },
 });
 
 export const label = style({
@@ -26,6 +37,11 @@ export const label = style({
   color: "#828282",
   fontSize: "20px",
   marginTop: "16px",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      fontSize:12,
+    },
+  },
 });
 
 export const text = style({
@@ -35,6 +51,12 @@ export const text = style({
   color: "#1F1F1F",
   marginTop: "4px",
   lineHeight: 1.5,
+  "@media": {
+    "screen and (max-width: 768px)": {
+      fontSize:14,
+      marginBottom:10,
+    },
+  },
 });
 
 export const map = style({
@@ -42,4 +64,10 @@ export const map = style({
   height: "500px",
   borderRadius: "16px",
   overflow: "hidden",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      width:350,
+      height:160,
+    },
+  },
 });

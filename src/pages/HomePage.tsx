@@ -47,9 +47,11 @@ import {
   ratingLeft,
   ratingTime,
   ratingValue,
+  secondBlockFotoFirst,
   secondBlockSection,
   secondWrapp,
   sectionThirdCards,
+  sectionThirdCardsStyle,
   text,
   textGray,
   textNameFirst,
@@ -171,7 +173,7 @@ export const HomePage: React.FC = () => {
             </div>
           </div>
           <div className={secondBlockSection}>
-            <img src={secondBlockFoto} alt="картинка" />
+            <img className={secondBlockFotoFirst} src={secondBlockFoto} alt="картинка" />
           </div>
         </div>
       </section>
@@ -192,7 +194,7 @@ export const HomePage: React.FC = () => {
       </section>
 
       <section className={sectionThirdCards}>
-        <div style={{ display: "flex", gap: "20px" }}>
+        <div className={sectionThirdCardsStyle}>
           {cardsData.map((card, index) => {
             const isHovered = hoveredIndex === index;
 
