@@ -26,8 +26,7 @@ export const firstSectionContainer = style({
 export const secondBlockFotoFirst = style({
   "@media": {
     "screen and (max-width: 768px)": {
-      height: 378,
-      width: 350,
+      width:"100%",
     },
   },
 })
@@ -203,7 +202,7 @@ export const sectionThirdCards = style({
   padding: "0 96px 127px 96px",
   "@media": {
     "screen and (max-width: 768px)": {
-      padding:0,
+      padding:"0 0 20px 0",
     },
   },
 });
@@ -214,7 +213,7 @@ export const sectionThirdCardsStyle= style({
    "@media": {
     "screen and (max-width: 768px)": {
       display:"block",
-      
+      padding:"0 12px"
     },
   },
 })
@@ -288,7 +287,7 @@ export const fourSectionServices = style({
   padding: "0 96px 125px 96px",
   "@media": {
     "screen and (max-width: 768px)": {
-      padding: "0 20px"
+      padding: "0 20px 44px 20px"
     },
   },
 });
@@ -366,7 +365,7 @@ export const card = style({
   border: "1px solid #e0e0e0",
   borderRadius: "16px",
   padding: "24px 25px",
-  minHeight: "140px",
+  
   backgroundColor: "#fff",
   display: "flex",
   flexDirection: "column",

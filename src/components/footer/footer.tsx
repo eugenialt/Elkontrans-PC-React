@@ -21,8 +21,10 @@ export const Footer = () => {
               <li>Контакты</li>
               <li>Калькулятор</li>
             </ul>
+            <div className={styles.main}>
         <div className={styles.privacy}>Политика конфиденциальности</div>
         <div className={styles.company}>ЧТУП «ЭльКонТранс плюс»</div>
+        </div>
       </div>
 
       <div className={styles.wrapperTwo}>
@@ -55,7 +57,12 @@ export const Footer = () => {
               <span><img src={email} alt="email" /></span>
               <span><img src={inst} alt="inst" /></span>
             </div>
+            
           </div>
+          <div className={styles.mobilelistgray}>
+            <div className={styles.privacy}>Политика конфиденциальности</div>
+            <div className={styles.company}>ЧТУП «ЭльКонТранс плюс»</div>
+            </div>
         </div>
       </div>
     </footer>

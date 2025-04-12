@@ -8,7 +8,7 @@ export const wrapper = style({
   "@media": {
     "screen and (max-width: 768px)": {
       display:"block",
-      padding:"34px 20px"
+      padding:"44px 20px"
     },
   },
 });
@@ -66,7 +66,6 @@ export const map = style({
   overflow: "hidden",
   "@media": {
     "screen and (max-width: 768px)": {
-      width:350,
       height:160,
     },
   },

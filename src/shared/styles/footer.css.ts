@@ -22,7 +22,7 @@ export const left = style({
   borderRadius: "16px",
   flexDirection: "column",
   justifyContent: "space-between",
-  width: "40%",
+  width: "50%",
 
   display: "flex",
 
@@ -71,7 +71,7 @@ export const privacy = style({
 
   "@media": {
     "screen and (max-width: 768px)": {
-      display:"none",
+      fontSize: "12px",
     },
   },
 });
@@ -82,7 +82,7 @@ export const company = style({
 
   "@media": {
     "screen and (max-width: 768px)": {
-      display:"none"
+      fontSize: "12px",
     },
   },
 });
@@ -154,6 +154,14 @@ export const list = style({
   },
 });
 
+export const main = style({
+  "@media": {
+    "screen and (max-width: 768px)": {
+      display:"none",
+    },
+  },
+});
+
 export const mobilelist = style({
    display:"none",
 
@@ -206,7 +214,6 @@ export const icons = style({
     "screen and (max-width: 768px)": {
       justifyContent: "center",
       fontSize: "24px",
-      marginTop: "24px",
     },
   },
 });

@@ -24,7 +24,7 @@ export const title = style({
   "@media": {
     "screen and (max-width: 768px)": {
       fontSize:20,
-      padding:"0 0 4px "
+      padding:"0 0 8px "
     },
   },
 });
@@ -38,6 +38,7 @@ export const subtitle = style({
     "screen and (max-width: 768px)": {
       fontSize:10,
       padding:"0 0 24px 0",
+      fontFamily:"Moderustic"
     },
   },
 });
@@ -46,11 +47,16 @@ export const radioGroup = style({
   display: "flex",
   flexDirection: "column",
   marginBottom: "20px",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      marginBottom:"0px"
+    },
+  },
 });
 
 export const input = style({
   marginBottom: "18px",
-  borderRadius: "6px",
+  borderRadius: "16px",
   display: "flex",
   fontSize: 14,
   height:57,
@@ -63,6 +69,8 @@ export const input = style({
   "@media": {
     "screen and (max-width: 768px)": {
       width:310,
+      fontSize:"10px",
+      marginBottom:"8px"
     },
   },
 });
@@ -77,6 +85,8 @@ export const labelText = style({
   "@media": {
     "screen and (max-width: 768px)": {
       fontSize:14,
+      display:"flex",
+      alignItems:"center"
     },
   },
 });
