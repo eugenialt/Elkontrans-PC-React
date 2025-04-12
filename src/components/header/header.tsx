@@ -3,9 +3,20 @@ import headerLogo from "../../assets/headerLogo.svg"
 import burgerMenu from "../../assets/burgerMenu.svg"
 import { LanguageSwitcher } from '../languageSwitcher/languageSwitcher';
 import { useTranslation } from 'react-i18next';
+import { useNavigate } from "react-router-dom";
 
 export const Header = () => {
   const { t } = useTranslation();
+  const navigate = useNavigate();
+
+  const handleClickToServices = () => {
+    navigate("/services");
+  };
+
+  const handleClickToHome = () => {
+    navigate("/");
+  };
+
   return (
   <div className={headerContainer}>
     <div className={imageLogogContainer}>
@@ -13,8 +24,8 @@ export const Header = () => {
     <div className={logoTextHeader}>ЭльКонТранс Плюс</div>
     </div>
     <div className={textHeaderContainer}>
-    <div className={textHeader}>{t('header.home')}</div>
-    <div className={textHeader}>{t('header.services')}</div>
+    <div onClick={handleClickToHome} className={textHeader}>{t('header.home')}</div>
+    <div onClick={handleClickToServices} className={textHeader}>{t('header.services')}</div>
     <div className={textHeader}>{t('header.about')}</div>
     <div className={textHeader}>{t('header.contacts')}</div>
     <div className={textHeader}>{t('header.calculator')}</div>
