@@ -21,7 +21,7 @@ export const Header = () => {
   <div className={headerContainer}>
     <div className={imageLogogContainer}>
    <img className={headerMediaLogo} src={headerLogo} alt="Логотип" />
-    <div className={logoTextHeader}>ЭльКонТранс Плюс</div>
+    <div onClick={handleClickToHome} className={logoTextHeader}>ЭльКонТранс Плюс</div>
     </div>
     <div className={textHeaderContainer}>
     <div onClick={handleClickToHome} className={textHeader}>{t('header.home')}</div>

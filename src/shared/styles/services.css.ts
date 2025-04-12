@@ -4,22 +4,40 @@ export const container = style({
   display: "flex",
   flexDirection: "column",
   padding: "0 96px",
+
+  "@media": {
+    "screen and (max-width: 768px)": {
+      padding: "0 20px 60px 20px",
+    },
+  },
 });
 
 export const containerTwo = style({
   display: "flex",
   padding: "0 96px",
   backgroundColor: "#F5F5F5",
-  alignItems:"center",
-  gap:23
+  alignItems: "center",
+  gap: 23,
+  "@media": {
+    "screen and (max-width: 768px)": {
+      padding:"44px 20px",
+      display:"block"
+    },
+  },
 });
 
 export const containerThree = style({
-    display: "flex",
-    padding: "0 96px",
-    alignItems:"center",
-    gap:23
-  });
+  display: "flex",
+  padding: "0 96px",
+  alignItems: "center",
+  gap: 23,
+  "@media": {
+    "screen and (max-width: 768px)": {
+      padding:"0 20px",
+      display:"block"
+    },
+  },
+});
 
 export const nav = style({
   display: "flex",
@@ -27,6 +45,12 @@ export const nav = style({
   justifyContent: "center",
   gap: "20px",
   marginBottom: "45px",
+
+  "@media": {
+    "screen and (max-width: 768px)": {
+      gap: 12,
+    },
+  },
 });
 
 export const navButton = style({
@@ -48,12 +72,24 @@ export const navButton = style({
       boxShadow: "0 0 0 2px #a0b4ff",
     },
   },
+
+  "@media": {
+    "screen and (max-width: 768px)": {
+      width: 350,
+      fontSize: 10,
+    },
+  },
 });
 
 export const wrapperNav = style({
   display: "flex",
   gap: 12,
   padding: "0 96px",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      display: "none",
+    },
+  },
 });
 
 export const wrapperNavHome = style({
@@ -73,21 +109,38 @@ export const section = style({
   scrollMarginTop: "100px",
   padding: "126px 0 ",
   width: "50%",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      width: "100%",
+      padding: 0,
+    },
+  },
 });
 
 export const sectionTwo = style({
   scrollMarginTop: "100px",
   padding: "126px 0 ",
   width: "50%",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      width: "100%",
+      padding: "24px 0",
+    },
+  },
 });
 
 export const sectionThree = style({
-    scrollMarginTop: "100px",
-    padding: "126px 0 ",
-    display:"flex",
-    alignItems:"center",
-    gap:38,
-  });
+  scrollMarginTop: "100px",
+  padding: "126px 0 ",
+  display: "flex",
+  alignItems: "center",
+  gap: 38,
+  "@media": {
+    "screen and (max-width: 768px)": {
+      padding:0
+    },
+  },
+});
 
 export const title = style({
   color: "#1B18CB",
@@ -95,6 +148,11 @@ export const title = style({
   fontWeight: 500,
   fontFamily: "Moderustic",
   marginBottom: 12,
+  "@media": {
+    "screen and (max-width: 768px)": {
+      fontSize: 20,
+    },
+  },
 });
 
 export const subTitle = style({
@@ -103,42 +161,64 @@ export const subTitle = style({
   fontWeight: 400,
   fontFamily: "Moderustic",
   marginBottom: 44,
-  width:"65%"
+  width: "65%",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      fontSize: 10,
+      width: "100%",
+      marginBottom:24,
+    },
+  },
 });
 
 export const ulTitle = style({
-    position: "relative",
-    paddingLeft: "24px",
-    color: "#1F1F1F",
-    fontSize: 20,
-    fontWeight: 300,
-    fontFamily: "Moderustic",
-    lineHeight: "1.4",
+  position: "relative",
+  paddingLeft: "24px",
+  color: "#1F1F1F",
+  fontSize: 20,
+  fontWeight: 300,
+  fontFamily: "Moderustic",
+  lineHeight: "1.4",
+
+  "::before": {
+    content: '""',
+    position: "absolute",
+    left: 0,
+    top: "24px",
+    width: "8px",
+    height: "8px",
+    backgroundColor: "#1B18CB",
+    borderRadius: "50%",
+  },
   
-    "::before": {
-      content: '""',
-      position: "absolute",
-      left: 0,
-      top: "24px",
-      width: "8px",
-      height: "8px",
-      backgroundColor: "#1B18CB",
-      borderRadius: "50%",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      fontSize:14,
+      "::before": {
+        width: "6px",
+        height: "6px",  
+        top:19,
+      },
     },
-  });
+  },
+});
 
 export const ulContainer = style({
-    marginBottom:44,
-    listStyle: "none",
+  marginBottom: 44,
+  listStyle: "none",
   paddingLeft: 0,
   display: "flex",
   flexDirection: "column",
   gap: "20px",
-})
+  "@media": {
+    "screen and (max-width: 768px)": {
+      gap: 12,
+      marginBottom:24,
+    },
+  },
+});
 
-export const ulDivContainer = style({
-
-})
+export const ulDivContainer = style({});
 
 export const linkStyle = style({
   fontSize: 14,
@@ -169,6 +249,12 @@ export const imageBlock = style({
   flexDirection: "column",
   gap: "20px",
   width: "50%",
+
+  "@media": {
+    "screen and (max-width: 768px)": {
+      display:"none"
+    },
+  },
 });
 
 export const imgLarge = style({
@@ -182,11 +268,26 @@ export const imgGrid = style({
   gap: "20px",
 });
 
-export const imgGridFlex = style({
-    display:"flex",
-    flexDirection:"column",
-    gap:35,
+export const imgGridMobile = style({
+    display:"none",
+    "@media": {
+    "screen and (max-width: 768px)": {
+        display:"block",
+        marginBottom:24,
+    },
+  },
 })
+
+export const imgGridFlex = style({
+  display: "flex",
+  flexDirection: "column",
+  gap: 35,
+  "@media": {
+    "screen and (max-width: 768px)": {
+      display:"none"
+    },
+  },
+});
 
 export const imgSmall = style({
   height: "auto",
@@ -194,30 +295,48 @@ export const imgSmall = style({
   objectFit: "cover",
 });
 
-export const imgSmallFour = style({
+export const imgSmallMob = style({
     height: "auto",
-    borderRadius: "12px",
     objectFit: "cover",
   });
-  
 
+export const imgSmallFour = style({
+  height: "auto",
+  borderRadius: "12px",
+  objectFit: "cover",
+});
 
 export const flexDiv = style({
-    padding:"0 4px 0 51px",
-    backgroundColor: "#F5F5F5",
-    height:700,
-    borderRadius:24,
-    display:"flex",
-    flexDirection:"column",
-    justifyContent:"center"
-})
+  padding: "0 4px 0 51px",
+  backgroundColor: "#F5F5F5",
+  height: 700,
+  borderRadius: 24,
+  display: "flex",
+  flexDirection: "column",
+  justifyContent: "center",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      backgroundColor:"transparent",
+      padding:"44px 20px",
+      display:"block",
+      height:210,
+    },
+  },
+});
 
 export const flexDivFour = style({
-    padding:"0 4px 0 51px",
-    border:"1px solid #1F1F1F",
-    height:640,
-    borderRadius:24,
-    display:"flex",
-    flexDirection:"column",
-    justifyContent:"center"
-})
+  padding: "0 4px 0 51px",
+  border: "1px solid #1F1F1F",
+  height: 640,
+  borderRadius: 24,
+  display: "flex",
+  flexDirection: "column",
+  justifyContent: "center",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      height:210,
+      border:"none",
+      padding:"44px 20px",
+    },
+  },
+});
