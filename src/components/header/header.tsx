@@ -21,6 +21,10 @@ export const Header = () => {
     navigate("/about");
   };
 
+  const handleClickToContact = () => {
+    navigate("/contact");
+  };
+
   return (
   <div className={headerContainer}>
     <div className={imageLogogContainer}>
@@ -31,7 +35,7 @@ export const Header = () => {
     <div onClick={handleClickToHome} className={textHeader}>{t('header.home')}</div>
     <div onClick={handleClickToServices} className={textHeader}>{t('header.services')}</div>
     <div onClick={handleClickToAbout} className={textHeader}>{t('header.about')}</div>
-    <div className={textHeader}>{t('header.contacts')}</div>
+    <div onClick={handleClickToContact} className={textHeader}>{t('header.contacts')}</div>
     <div className={textHeader}>{t('header.calculator')}</div>
     </div>
     <div className={headerContainertoNumber}>
