@@ -8,6 +8,12 @@ export const ContainerTologo = style({
   display: "flex",
   alignItems: "center",
   gap: 180,
+  "@media": {
+    "screen and (max-width: 768px)": {
+      padding: "0 20px 20px 20px ",
+      display: "block",
+    },
+  },
 });
 
 export const WrapperToLogo = style({
@@ -19,16 +25,31 @@ export const subTitlelogo = style({
   fontSize: 20,
   fontWeight: 300,
   marginBottom: 16,
+  "@media": {
+    "screen and (max-width: 768px)": {
+      fontSize: 14,
+    },
+  },
 });
 
 export const logoText = style({
   fontSize: 47,
   fontWeight: 500,
   color: "#1B18CB",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      fontSize: 20,
+    },
+  },
 });
 
 export const logoTextDiscr = style({
   color: "#828282",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      fontSize: 14,
+    },
+  },
 });
 
 //Section Link
@@ -66,7 +87,7 @@ export const containerTwo = style({
   gap: 23,
   "@media": {
     "screen and (max-width: 768px)": {
-      padding: "44px 20px",
+      padding:0,
       display: "block",
     },
   },
@@ -77,8 +98,7 @@ export const sectionTwo = style({
 
   "@media": {
     "screen and (max-width: 768px)": {
-      width: "100%",
-      padding: "24px 0",
+      padding: "24px 20px"
     },
   },
 });
@@ -92,8 +112,13 @@ export const title = style({
   "@media": {
     "screen and (max-width: 768px)": {
       fontSize: 20,
+      marginBottom: 20,
     },
   },
+});
+export const imgSmallMob = style({
+  height: "auto",
+  objectFit: "cover",
 });
 
 export const subTitle = style({
@@ -105,7 +130,6 @@ export const subTitle = style({
     "screen and (max-width: 768px)": {
       fontSize: 10,
       width: "100%",
-      marginBottom: 24,
     },
   },
 });
@@ -140,7 +164,7 @@ export const imgGridMobile = style({
 //Section Three
 
 export const flexDivFour = style({
-  padding: "132px 42px 78px 96px",
+  padding: "65px 42px 65px 96px",
   border: "1px solid #1F1F1F",
   borderRadius: 24,
   display: "flex",
@@ -148,9 +172,8 @@ export const flexDivFour = style({
   justifyContent: "center",
   "@media": {
     "screen and (max-width: 768px)": {
-      height: 210,
       border: "none",
-      padding: "44px 20px",
+      padding: "0px 20px",
     },
   },
 });
@@ -162,7 +185,7 @@ export const containerThree = style({
   gap: 23,
   "@media": {
     "screen and (max-width: 768px)": {
-      padding: "0 20px",
+      padding: "44px 20px",
       display: "block",
     },
   },
@@ -242,7 +265,7 @@ export const imgSmall = style({
 
 // Section four
 export const homeSecondSection = style({
-    padding:"0 0 44px 0",
+  padding: "0 0 44px 0",
   "@media": {
     "screen and (max-width: 768px)": {
       padding: "0 0 44px ",
@@ -299,10 +322,11 @@ export const overlayTitle = style({
 
 export const overlayText = style({
   fontSize: 20,
-  fontWeight: 400,
+  fontWeight: 300,
   "@media": {
     "screen and (max-width: 768px)": {
       fontSize: 14,
+      fontWeight:300,
     },
   },
 });

@@ -1,6 +1,7 @@
 import * as styles from "../shared/styles/aboutPage.css";
 import imageSectionOne from "../assets/about/imageSectionOne_one.png";
 import imageSectionTwoTwo from "../assets/about/imageSectionTwo_one.png";
+import imageSetionOneMob from "../assets/about/imageSectionOnePhone_one.png";
 
 export const AboutPage = () => {
   return (
@@ -26,6 +27,13 @@ export const AboutPage = () => {
       </div>
 
       <section id="control" className={styles.containerTwo}>
+        <div className={styles.imgGridMobile}>
+          <img
+            src={imageSetionOneMob}
+            className={styles.imgSmallMob}
+            alt="Текст"
+          />
+        </div>
         <div className={styles.sectionTwo}>
           <div className={styles.title}>Команда экспертов</div>
           <div className={styles.subTitle}>
@@ -44,13 +52,6 @@ export const AboutPage = () => {
           />
         </div>
       </section>
-      {/* <div className={styles.imgGridMobile}>
-        <img
-          src={}
-          className={styles.imgSmallMob}
-          alt="Текст"
-        />
-      </div> */}
 
       <section id="certification" className={styles.containerThree}>
         <div className={styles.imageBlock}>
@@ -62,19 +63,22 @@ export const AboutPage = () => {
         </div>
 
         <div className={styles.flexDivFour}>
-          <div className={styles.title}>Сертификация и сборы</div>
+          <div className={styles.title}>Сегодня у нас:</div>
           <div className={styles.subTitle}>
-            Помощь в получении разрешительных документов и уплате обязательных
-            платежей.
           </div>
           <ul className={styles.ulContainer}>
-            <li className={styles.ulTitle}>
-              Сертификация – оформление сертификатов соответствия и разрешений
-              на ввоз.
+          <li className={styles.ulTitle}>
+              6 филиалов, занимающихся услугами в сфере таможенного дела
             </li>
             <li className={styles.ulTitle}>
-              Утилизационный сбор – расчет и оплата сбора для ввоза транспортных
-              средств.
+              транспортно-логистический и экспедиционный отдел
+            </li>
+            <li className={styles.ulTitle}>
+              подразделение, занятое деятельностью по получению разрешительной
+              документации для ввоза/вывоза товаров
+            </li>
+            <li className={styles.ulTitle}>
+              филиал складской логистики и предварительного таможенного досмотра
             </li>
           </ul>
         </div>
