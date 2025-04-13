@@ -25,6 +25,9 @@ export const Header = () => {
     navigate("/contact");
   };
 
+  const handleClickToCalculator = () => {
+    navigate("/calculator");
+  };
   return (
   <div className={headerContainer}>
     <div className={imageLogogContainer}>
@@ -36,7 +39,7 @@ export const Header = () => {
     <div onClick={handleClickToServices} className={textHeader}>{t('header.services')}</div>
     <div onClick={handleClickToAbout} className={textHeader}>{t('header.about')}</div>
     <div onClick={handleClickToContact} className={textHeader}>{t('header.contacts')}</div>
-    <div className={textHeader}>{t('header.calculator')}</div>
+    <div onClick={handleClickToCalculator} className={textHeader}>{t('header.calculator')}</div>
     </div>
     <div className={headerContainertoNumber}>
     <div className={numberTextHeader}>+375 (44) 535-00-52</div>

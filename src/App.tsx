@@ -6,6 +6,7 @@ import { ServicesPage } from "./pages/ServicesPage";
 import { Footer } from "./components/footer/footer";
 import { AboutPage } from "./pages/AboutPage";
 import { ContactPage } from "./pages/ContactPage";
+import { CalculatorPage } from "./pages/CalculatorPage";
 
 function App() {
   return (
@@ -17,6 +18,7 @@ function App() {
           <Route path="/services" element={<ServicesPage />} />
           <Route path="/about" element={<AboutPage />}/>
           <Route path="/contact" element={<ContactPage />}/>
+          <Route path="/calculator" element={<CalculatorPage />}/>
         </Routes>
       </main>
       <Footer />
