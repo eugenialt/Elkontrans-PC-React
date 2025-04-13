@@ -14,6 +14,7 @@ import {
   wrapperNavNameLink,
   wrapperNav,
   containerYan,
+  imageContBlock,
 } from "../shared/styles/contact.css";
 import picture from "../assets/kontacts/imageSectionOne_one.png";
 import email from "../assets/footer/streamline_gmail.png";
@@ -70,7 +71,7 @@ export const ContactPage = () => {
           <button className={button}>Оставить заявку</button>
         </div>
 
-        <div className="image-block">
+        <div className={imageContBlock}>
           <img src={picture} alt="visual" />
         </div>
       </div>

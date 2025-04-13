@@ -6,6 +6,11 @@ export const container = style({
   width: "100%",
   fontFamily: "sans-serif",
   padding: "0 0 44px 0",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      padding:0,
+    },
+  },
 });
 
 export const contactBlock = style({
@@ -15,6 +20,11 @@ export const contactBlock = style({
   color: "#1a1a1a",
   display: "flex",
   flexDirection: "column",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      padding:"44px 20px"
+    },
+  },
 });
 
 export const containerImg = style({
@@ -27,6 +37,12 @@ export const heading = style({
   color: "#1B18CB",
   fontFamily: "Moderustic",
   marginBottom: 44,
+  "@media": {
+    "screen and (max-width: 768px)": {
+     fontSize:20,
+     marginBottom:24,
+    },
+  },
 });
 
 export const label = style({
@@ -34,6 +50,12 @@ export const label = style({
   color: "#828282",
   marginBottom: 20,
   fontFamily: "Moderustic",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      fontSize:14,
+      
+    },
+  },
 });
 
 export const value = style({
@@ -42,6 +64,11 @@ export const value = style({
   color: "#1F1F1F",
   marginBottom: 24,
   fontFamily: "Moderustic",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      fontSize:14,
+    },
+  },
 });
 
 export const button = style({
@@ -55,6 +82,12 @@ export const button = style({
   border: "none",
   width: "fit-content",
   cursor: "pointer",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      padding:"8px 36px",
+      fontSize:14,
+    },
+  },
 });
 
 export const imgContainer = style({
@@ -67,6 +100,11 @@ export const icon = style({
   width: "24px",
   height: "24px",
   padding: "1px 0",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      padding:0,
+    },
+  },
 });
 
 export const labelTwo = style({
@@ -75,6 +113,12 @@ export const labelTwo = style({
   fontSize: 20,
   fontWeight: 300,
   marginBottom: 20,
+  "@media": {
+    "screen and (max-width: 768px)": {
+      fontSize:14,
+      marginBottom:12,
+    },
+  },
 });
 
 export const valueNum = style({
@@ -83,6 +127,11 @@ export const valueNum = style({
   fontSize: 20,
   marginBottom: 20,
   fontWeight: 700,
+  "@media": {
+    "screen and (max-width: 768px)": {
+      fontSize:14,
+    },
+  },
 });
 export const wrapperNav = style({
   display: "flex",
@@ -109,5 +158,18 @@ export const wrapperNavNameLink = style({
 });
 
 export const containerYan = style({
-    padding:"0 96px 44px 96px"
+    padding:"0 96px 44px 96px",
+    "@media": {
+    "screen and (max-width: 768px)": {
+      padding:"40px 20px"
+    },
+  },
+})
+
+export const imageContBlock = style({
+    "@media": {
+    "screen and (max-width: 768px)": {
+      display: "none",
+    },
+  },
 })
