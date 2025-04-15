@@ -86,7 +86,7 @@ export const burgerMenu = style({
 });
 
 export const titleMenu = style({
-  fontSize: 10,
+  fontSize: 14,
   fontWeight: 700,
   fontFamily: "Unbounded",
 });
@@ -103,12 +103,12 @@ export const burgerMenuAdaptive = style({
 export const mobileMenu = style({
   display: "flex",
   flexDirection: "column",
-  gap: 4,
+  gap: 8,
   marginBottom: 100,
 });
 
 export const mobileMenuItem = style({
-  fontSize: "10px",
+  fontSize: "12px",
   fontWeight: "300",
   fontFamily: "Moderustic",
 });

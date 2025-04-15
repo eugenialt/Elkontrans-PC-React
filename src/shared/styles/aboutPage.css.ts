@@ -119,6 +119,7 @@ export const title = style({
 export const imgSmallMob = style({
   height: "auto",
   objectFit: "cover",
+  width: "100%",
 });
 
 export const subTitle = style({
