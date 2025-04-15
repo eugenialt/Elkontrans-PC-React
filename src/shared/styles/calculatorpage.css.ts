@@ -8,6 +8,7 @@ export const container = style({
   "@media": {
     "screen and (max-width: 768px)": {
       display: "block",
+      padding:0,
     },
   },
 });
@@ -31,6 +32,7 @@ export const title = style({
     "screen and (max-width: 768px)": {
       fontSize: 20,
       padding: "0 0 8px ",
+      color:"black"
     },
   },
 });
@@ -39,6 +41,11 @@ export const description = style({
   fontSize: 20,
   fontFamily: "Moderustic",
   fontWeight: 300,
+  "@media": {
+    "screen and (max-width: 768px)": {
+      fontSize:14,
+    },
+  },
 });
 
 export const titleBlack = style({
@@ -51,6 +58,7 @@ export const titleBlack = style({
     "screen and (max-width: 768px)": {
       fontSize: 20,
       padding: "0 0 8px ",
+      color:"#1B18CB"
     },
   },
 });
@@ -72,6 +80,8 @@ export const subtitle = style({
 
 export const radioGroup = style({
   marginBottom: "20px",
+  display:"flex",
+  flexDirection:"column",
   "@media": {
     "screen and (max-width: 768px)": {
       marginBottom: "0px",
@@ -145,17 +155,16 @@ export const link = style({
 });
 
 export const flexDivFour = style({
-  padding: "44px",
+  padding: "35px",
   border: "1px solid #1F1F1F",
   borderRadius: 24,
   display: "flex",
   flexDirection: "column",
-  width: "70%",
+  width: "75%",
   justifyContent: "center",
   "@media": {
     "screen and (max-width: 768px)": {
-      border: "none",
-      padding: "0px 20px",
+      width:"auto"
     },
   },
 });
@@ -166,7 +175,7 @@ export const containerThree = style({
   padding: "0 0 126px 0",
   "@media": {
     "screen and (max-width: 768px)": {
-      padding: "44px 20px",
+      padding: "36px 20px",
       display: "block",
     },
   },
@@ -201,12 +210,6 @@ export const imageBlock = style({
   display: "flex",
   flexDirection: "column",
   gap: "20px",
-
-  "@media": {
-    "screen and (max-width: 768px)": {
-      display: "none",
-    },
-  },
 });
 
 export const subtitleDecription = style({
@@ -214,12 +217,22 @@ export const subtitleDecription = style({
   fontFamily: "Moderustic",
   fontWeight: 400,
   marginBottom: 30,
+  "@media": {
+    "screen and (max-width: 768px)": {
+      fontSize:14
+    },
+  },
 });
 
 export const titleLogo = style({
   fontSize: 30,
   fontFamily: "Unbounded",
   fontWeight: 700,
+"@media": {
+    "screen and (max-width: 768px)": {
+      fontSize:20,
+    },
+  },
 });
 
 export const labelTwo = style({
@@ -227,12 +240,22 @@ export const labelTwo = style({
   fontFamily: "Moderustic",
   fontWeight: 300,
   marginBottom: 20,
+  "@media": {
+    "screen and (max-width: 768px)": {
+      fontSize:14,
+    },
+  },
 });
 export const valueNum = style({
   fontSize: 20,
   fontFamily: "Moderustic",
   fontWeight: 700,
   marginBottom: 20,
+  "@media": {
+    "screen and (max-width: 768px)": {
+      fontSize:14,
+    },
+  },
 });
 
 export const buttonTwo = style({
@@ -265,6 +288,12 @@ export const containerLogo = style({
   width: 154,
   height: 105,
   marginBottom: 28,
+  "@media": {
+    "screen and (max-width: 768px)": {
+      width:75,
+      height:54,
+    },
+  },
 });
 
 export const flexContainerOne = style({
