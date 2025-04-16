@@ -166,6 +166,9 @@ export const flexDivFour = style({
     "screen and (max-width: 768px)": {
       width:"auto"
     },
+    "screen and (min-width: 1480px)": {
+    width:"45%",
+    },
   },
 });
 

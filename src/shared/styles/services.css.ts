@@ -139,6 +139,9 @@ export const sectionThree = style({
     "screen and (max-width: 768px)": {
       padding:0
     },
+    "screen and (min-width: 1480px)": {
+      gap:238
+    },
   },
 });
 
@@ -254,6 +257,9 @@ export const imageBlock = style({
     "screen and (max-width: 768px)": {
       display:"none"
     },
+    "screen and (min-width: 1480px)": {
+      width:"auto"
+    },
   },
 });
 
@@ -293,6 +299,12 @@ export const imgSmall = style({
   height: "auto",
   borderRadius: "12px",
   objectFit: "cover",
+  "@media": {
+  "screen and (min-width: 1480px)": {
+      width:414,
+      height:200,
+    },
+  }
 });
 
 export const imgSmallMob = style({
@@ -337,6 +349,10 @@ export const flexDivFour = style({
       height:210,
       border:"none",
       padding:"44px 20px",
+    },
+    "screen and (min-width: 1480px)": {
+     padding:"72px 157px",
+     height:487
     },
   },
 });

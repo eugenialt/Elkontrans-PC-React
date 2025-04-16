@@ -2,6 +2,7 @@ import React from "react";
 // import { useTranslation } from "react-i18next";
 import secondBlockFoto from "../assets/home/secondBlockImage.png";
 import { CustomsCalculator } from "../components/CustomsCalculator/CustomsCalculator";
+import imageONE from "../assets/services/imageSectionOne_OneOne.svg"
 import {
   arrowButton,
   arrowNext,
@@ -80,7 +81,7 @@ const services = [
   {
     id: "01",
     title: "Таможенное оформление и сопровождение",
-    image: "",
+    image: imageONE,
   },
   {
     id: "02",
@@ -175,6 +176,7 @@ export const HomePage: React.FC = () => {
           <div className={secondBlockSection}>
             <img className={secondBlockFotoFirst} src={secondBlockFoto} alt="картинка" />
           </div>
+          
         </div>
       </section>
 

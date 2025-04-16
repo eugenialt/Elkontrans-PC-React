@@ -6,7 +6,11 @@ export const container = style({
 
   "@media": {
     "screen and (max-width: 768px)": {
-      display:"block"
+      display:"block",
+    },
+    "screen and (min-width: 1480px)": {
+    justifyContent:"normal",
+    gap:475,
     },
   },
 });
