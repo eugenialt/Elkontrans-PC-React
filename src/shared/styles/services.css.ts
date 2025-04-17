@@ -319,12 +319,16 @@ export const imgSmall = style({
       width:414,
       height:200,
     },
+    "screen and (max-width: 768px)": {
+      width:"100%"
+    },
   }
 });
 
 export const imgSmallMob = style({
     height: "auto",
     objectFit: "cover",
+    width:"100%"
   });
 
 export const imgSmallFour = style({
