@@ -251,6 +251,21 @@ export const imageBlock = style({
   display: "flex",
   flexDirection: "column",
   gap: "20px",
+
+  "@media": {
+    "screen and (max-width: 768px)": {
+      display:"none"
+    },
+    "screen and (min-width: 1480px)": {
+     width:"auto"
+    },
+  },
+});
+
+export const imageBlockTwo = style({
+  display: "flex",
+  flexDirection: "column",
+  gap: "20px",
   width: "50%",
 
   "@media": {
@@ -258,7 +273,7 @@ export const imageBlock = style({
       display:"none"
     },
     "screen and (min-width: 1480px)": {
-      width:"auto"
+     
     },
   },
 });

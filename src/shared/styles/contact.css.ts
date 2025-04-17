@@ -173,3 +173,13 @@ export const imageContBlock = style({
     },
   },
 })
+
+export const imageContImg = style({
+  width:885,
+  height:1096,
+  "@media": {
+  "screen and (min-width: 1480px)": {
+     width:1300
+    },
+  }
+})

@@ -15,8 +15,9 @@ import {
   wrapperNav,
   containerYan,
   imageContBlock,
+  imageContImg,
 } from "../shared/styles/contact.css";
-import picture from "../assets/kontacts/imageSectionOne_one.png";
+import picture from "../assets/kontacts/pic.png";
 import email from "../assets/footer/streamline_gmail.png";
 import inst from "../assets/footer/iconoir_instagram.png";
 import { Yandex } from "../components/ContactsSection/Yandex";
@@ -72,7 +73,7 @@ export const ContactPage = () => {
         </div>
 
         <div className={imageContBlock}>
-          <img src={picture} alt="visual" />
+          <img className={imageContImg} src={picture} alt="visual" />
         </div>
       </div>
       <div className={containerYan}>

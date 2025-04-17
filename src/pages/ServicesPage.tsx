@@ -135,7 +135,7 @@ export const ServicesPage = () => {
             Узнать стоимость
           </a>
         </div>
-        <div className={styles.imageBlock}>
+        <div className={styles.imageBlockTwo}>
           <img
             src={imageSectionTwoOne}
             className={styles.imgLarge}
