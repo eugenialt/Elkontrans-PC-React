@@ -14,7 +14,7 @@ export const container = style({
 });
 
 export const leftPanel = style({
-  flex: "1",
+
 });
 
 export const rightPanel = style({
@@ -332,3 +332,8 @@ export const wrapperNav = style({
     fontWeight: 600,
   });
   
+
+  export const flexContBut = style({
+    display:"flex",
+    flexDirection:"column"
+  })

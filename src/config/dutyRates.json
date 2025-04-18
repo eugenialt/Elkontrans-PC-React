@@ -1,0 +1,9 @@
+[
+    { "maxVolume": 1000, "rate": 1.2 },
+    { "maxVolume": 1500, "rate": 1.45 },
+    { "maxVolume": 1800, "rate": 1.5 },
+    { "maxVolume": 2300, "rate": 2.15 },
+    { "maxVolume": 3000, "rate": 2.15 },
+    { "maxVolume": 999999, "rate": 2.8 }
+  ]
+  

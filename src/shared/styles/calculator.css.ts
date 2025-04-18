@@ -122,3 +122,8 @@ export const link = style({
   color: "#1300ff",
   textDecoration: "underline",
 });
+
+export const flexContBut = style({
+  display:"flex",
+  flexDirection:"column"
+})
