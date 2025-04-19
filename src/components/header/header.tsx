@@ -46,7 +46,7 @@ export const Header = () => {
       <div className={imageLogogContainer}>
         <img className={headerMediaLogo} src={headerLogo} alt="Логотип" />
         <div onClick={() => handleNavigate("/")} className={logoTextHeader}>
-          ЭльКонТранс Плюс
+        {t("footer.logoText")}
         </div>
       </div>
 
@@ -96,7 +96,7 @@ export const Header = () => {
               marginBottom: 24,
             }}
           >
-            <div className={titleMenu}>Меню</div>
+            <div className={titleMenu}>{t("header.menu")}</div>
             <div className={burgerMenuAdaptive} onClick={toggleMenu}>
               <img className={burgerMenu} src={burgerMenu} alt="Закрыть" />
             </div>
@@ -148,9 +148,9 @@ export const Header = () => {
               flexDirection:"column",
             }}
           >
-            <div>Тел.: +375 (44) 535-00-52</div>
-            <div>Почта: telcontransplus@gmail.com</div>
-            <div>г. Минск, ул. Тимирязева,114</div>
+            <div>{t("footer.phone")}</div>
+            <div>{t("footer.email")}</div>
+            <div>{t("sectionsContact.addressValue")}</div>
 
             <div style={{ display: "flex", gap: "8px",justifyContent:"center", marginTop: "12px" }}>
               <img src={miniPhone} alt="phone" />
@@ -160,7 +160,7 @@ export const Header = () => {
 
             <div style={{ marginTop: "10px", display: "flex", flexDirection:"column",alignItems:"center",}}>
               <a href="/privacy-policy" style={{ color: "#666"}}>
-                Политика конфиденциальности
+              {t("footer.privacy")}
               </a>
               <div>ИП Lorem ipsum</div>
             </div>

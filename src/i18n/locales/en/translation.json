@@ -4,7 +4,8 @@
     "services": "Services",
     "about": "About Us",
     "contacts": "Contacts",
-    "calculator": "Calculator"
+    "calculator": "Calculator",
+     "menu": "Menu"
   },
   "home": {
     "all": "All",
