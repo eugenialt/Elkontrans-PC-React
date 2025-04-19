@@ -2,6 +2,7 @@ import React, { useEffect, useState } from "react";
 import * as styles from "../shared/styles/calculatorpage.css";
 import logo from "../assets/calculator/logo.svg";
 import dutyRates from "../config/dutyRates.json";
+import { useTranslation } from "react-i18next";
 
 interface Result {
   dutyEUR: string;
@@ -17,6 +18,7 @@ export const CalculatorPage: React.FC = () => {
   const [exchangeRate, setExchangeRate] = useState<number | null>(null);
   const [isPrivileged, setIsPrivileged] = useState(false);
   const [result, setResult] = useState<Result | null>(null);
+  const { t } = useTranslation();
 
   // Автоподгрузка курса с API НБ РБ
   useEffect(() => {
@@ -69,24 +71,24 @@ export const CalculatorPage: React.FC = () => {
   return (
     <>
       <div className={styles.wrapperNav}>
-        <div className={styles.wrapperNavHome}>Главная</div>
+        <div className={styles.wrapperNavHome}>{t("navigationPage.home")}</div>
         <div className={styles.wrapperNavStrel}> - </div>
-        <div className={styles.wrapperNavNameLink}>О нас</div>
+        <div className={styles.wrapperNavNameLink}>{t("calculatorInf")}</div>
       </div>
 
       <section id="certification" className={styles.containerThree}>
         <div className={styles.container}>
           <div className={styles.leftPanel}>
-            <div className={styles.title}>Таможенный калькулятор РБ</div>
+            <div className={styles.title}>{t("calculatorPage.title")}</div>
             <div className={styles.subtitle}>
-              Учитывает пошлину, акциз, утильсбор, НДС и таможенный сбор
+            {t("calculatorPage.subtitle")}
             </div>
           </div>
 
           <div className={styles.rightPanel}>
             <input
               className={styles.input}
-              placeholder="Объем двигателя, в см³"
+              placeholder={t("calculatorPage.input.engineVolume")}
               value={engineVolume}
               onChange={(e) => setEngineVolume(e.target.value)}
             />
@@ -94,14 +96,14 @@ export const CalculatorPage: React.FC = () => {
             <input
               className={styles.input}
               type="date"
-              placeholder="Дата выпуска авто"
+              placeholder={t("calculatorPage.input.releasDate")}
               value={releaseDate}
               onChange={(e) => setReleaseDate(e.target.value)}
             />
 
             <input
               className={styles.input}
-              placeholder="Стоимость авто в EUR"
+              placeholder={t("calculatorPage.input.carPrice")}
               value={carPrice}
               onChange={(e) => setCarPrice(e.target.value)}
             />
@@ -113,30 +115,30 @@ export const CalculatorPage: React.FC = () => {
                   checked={isPrivileged}
                   onChange={() => setIsPrivileged(!isPrivileged)}
                 />
-                Есть льготы (по Указу №140)
+                {t("calculatorPage.checkbox")}
               </label>
 
               <button className={styles.button} onClick={calculate}>
-                Рассчитать
+              {t("calculatorPage.calculateButton")}
               </button>
             </div>
 
             {result && (
               <div className={styles.result}>
                 <div>
-                  Пошлина:{" "}
+                {t("results.duty")}{" "}
                   <span className={styles.link}>{result.dutyEUR} EUR</span>
                 </div>
                 <div>
-                  Акциз:{" "}
+                {t("results.excise")}{" "}
                   <span className={styles.link}>{result.exciseEUR} EUR</span>
                 </div>
                 <div>
-                  НДС: <span className={styles.link}>{result.vatBYN} BYN</span>
+                {t("results.vat")} <span className={styles.link}>{result.vatBYN} BYN</span>
                 </div>
                 <div>
                   <strong>
-                    Итог:{" "}
+                  {t("results.total")}{" "}
                     <span className={styles.link}>{result.totalBYN} BYN</span>
                   </strong>
                 </div>
@@ -153,17 +155,17 @@ export const CalculatorPage: React.FC = () => {
                 alt="calculate"
                 className={styles.containerLogo}
               />
-              <div className={styles.titleLogo}>ЭльКонТранс Плюс</div>
-              <div className={styles.description}>Таможенные услуги</div>
+              <div className={styles.titleLogo}>{t("company.name")}</div>
+              <div className={styles.description}>{t("company.services")}</div>
             </div>
 
-            <div className={styles.subtitleDecription}>Остались вопросы?</div>
+            <div className={styles.subtitleDecription}>{t("contactCalculator.questions")}</div>
 
-            <div className={styles.labelTwo}>Свяжитесь с нами по номеру:</div>
+            <div className={styles.labelTwo}>{t("contactCalculator.contactByPhone")}</div>
             <div className={styles.valueNum}>+375 (44) 535-00-52</div>
 
-            <div className={styles.labelText}>или оставьте заявку онлайн</div>
-            <button className={styles.buttonTwo}>Оставить заявку</button>
+            <div className={styles.labelText}>{t("contactCalculator.orLeaveRequest")}</div>
+            <button className={styles.buttonTwo}>{t("contactCalculator.leaveRequestButton")}</button>
           </div>
         </div>
       </section>

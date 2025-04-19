@@ -196,5 +196,55 @@
   "bottomSection": {
     "title": "Fast and Reliable",
     "description": "Our team works quickly and cohesively, allowing even complex tasks to be resolved in the shortest possible time. We have developed efficient processes and implemented modern technologies so that every stage runs without delays."
+  },
+  "contact": "Contacts",
+  "sectionsContact": {
+    "social": "Social networks",
+    "emailLabel": "Email:",
+    "emailValue": "elcontransplus@gmail.com",
+    "instagramLabel": "Instagram:",
+    "instagramValue": "@elkontransplus",
+
+    "addressHeader": "Address and working hours",
+    "addressLabel": "Address:",
+    "addressValue": "Minsk, Timiryazev str., 114",
+    "scheduleLabel": "Working hours:",
+    "scheduleWeek": "Mon - Fri: from 8:00 to 18:00",
+    "scheduleWeekend": "Sat - Sun: days off",
+
+    "contactUs": "Contact us",
+    "byPhone": "Leave a request by phone:",
+    "phoneNumber": "+375 (44) 535-00-52",
+    "orOnline": "or do it online:",
+    "submitButton": "Submit request"
+  },
+  "calculatorInf": "Calculator",
+  "calculatorPage": {
+    "title": "RB Customs calculator",
+    "subtitle": "Considers duty, excise tax, recycling fee, VAT and customs duty",
+    "input": {
+      "engineVolume": "Engine volume, in cm³",
+      "releaseDate": "Car release date",
+      "carPrice": "Car price in EUR"
+    },
+    "checkbox": "There are benefits (according to Decree No. 140)",
+    "calculateButton": "Calculate",
+    "results": {
+      "duty": "Duty",
+      "excise": "Excise tax",
+      "vat": "VAT",
+      "total": "Total"
+    }
+  },
+  "company": {
+    "name": "ElKonTrans Plus",
+    "services": "Customs services"
+  },
+  "contactCalculator": {
+    "questions": "Any questions left?",
+    "contactByPhone": "Contact us by phone:",
+    "phone": "+375 (44) 535-00-52",
+    "orLeaveRequest": "or leave a request online",
+    "leaveRequestButton": "Leave a request"
   }
 }

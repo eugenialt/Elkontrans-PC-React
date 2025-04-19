@@ -21,28 +21,31 @@ import picture from "../assets/kontacts/pic.png";
 import email from "../assets/footer/streamline_gmail.png";
 import inst from "../assets/footer/iconoir_instagram.png";
 import { Yandex } from "../components/ContactsSection/Yandex";
+import { useTranslation } from "react-i18next";
 
 export const ContactPage = () => {
+    const { t } = useTranslation();
+  
   return (
     <>
       <div className={wrapperNav}>
-        <div className={wrapperNavHome}>Главная</div>
+        <div className={wrapperNavHome}>{t("navigationPage.home")}</div>
         <div className={wrapperNavNameLink}> - </div>
-        <div className={wrapperNavNameLink}>Контакты</div>
+        <div className={wrapperNavNameLink}>{t("contact")}</div>
       </div>
       <div className={container}>
         <div className={contactBlock}>
           <div className={containerImg}>
-            <div className={heading}>Социальные сети</div>
+            <div className={heading}>{t("sectionsContact.social")}</div>
             <div>
-              <div className={label}>Электронная почта:</div>
+              <div className={label}>{t("sectionsContact.emailLabel")}</div>
               <div className={imgContainer}>
                 <img src={email} className={icon} alt="имейл" />
                 <div className={value}>elcontransplus@gmail.com</div>
               </div>
             </div>
             <div>
-              <div className={label}>Инстаграм:</div>
+              <div className={label}>{t("sectionsContact.instagramLabel")}</div>
               <div className={imgContainer}>
                 <img src={inst} className={icon} alt="имейл" />
                 <div className={value}>@elkontransplus</div>
@@ -51,25 +54,25 @@ export const ContactPage = () => {
           </div>
 
           <div className={containerImg}>
-            <div className={heading}>Адрес и режим работы</div>
+            <div className={heading}>{t("sectionsContact.addressHeader")}</div>
             <div>
-              <div className={label}>Адрес:</div>
-              <div className={value}>г. Минск, ул. Тимирязева, 114</div>
+              <div className={label}>{t("sectionsContact.addressLabel")}</div>
+              <div className={value}>{t("sectionsContact.addressValue")}</div>
             </div>
             <div>
-              <div className={label}>Режим работы:</div>
-              <div className={value}>Пн - Пт: с 8:00 до 18:00</div>
-              <div className={value}>Сб - Вс: выходные дни</div>
+              <div className={label}>{t("sectionsContact.scheduleLabel")}</div>
+              <div className={value}>{t("sectionsContact.scheduleWeek")}</div>
+              <div className={value}>{t("sectionsContact.scheduleWeekend")}</div>
             </div>
           </div>
 
-          <div className={heading}>Свяжитесь с нами</div>
+          <div className={heading}>{t("sectionsContact.contactUs")}</div>
           <div>
-            <div className={labelTwo}>Оставьте заявку по номеру:</div>
+            <div className={labelTwo}>{t("sectionsContact.byPhone")}</div>
             <div className={valueNum}>+375 (44) 535-00-52</div>
           </div>
-          <div className={labelTwo}>или сделайте это онлайн:</div>
-          <button className={button}>Оставить заявку</button>
+          <div className={labelTwo}>{t("sectionsContact.orOnline")}</div>
+          <button className={button}>{t("sectionsContact.submitButton")}</button>
         </div>
 
         <div className={imageContBlock}>

@@ -192,5 +192,55 @@
   "bottomSection": {
     "title": "Быстро и надёжно",
     "description": "Наша команда действует быстро и слаженно, благодаря чему даже сложные задачи решаются в кратчайшие сроки. Мы разработали эффективные процессы и внедрили современные технологии, чтобы каждая стадия проходила без задержек."
+  },
+  "contact": "Контакты",
+  "sectionsContact": {
+    "social": "Социальные сети",
+    "emailLabel": "Электронная почта:",
+    "emailValue": "elcontransplus@gmail.com",
+    "instagramLabel": "Инстаграм:",
+    "instagramValue": "@elkontransplus",
+
+    "addressHeader": "Адрес и режим работы",
+    "addressLabel": "Адрес:",
+    "addressValue": "г. Минск, ул. Тимирязева, 114",
+    "scheduleLabel": "Режим работы:",
+    "scheduleWeek": "Пн - Пт: с 8:00 до 18:00",
+    "scheduleWeekend": "Сб - Вс: выходные дни",
+
+    "contactUs": "Свяжитесь с нами",
+    "byPhone": "Оставьте заявку по номеру:",
+    "phoneNumber": "+375 (44) 535-00-52",
+    "orOnline": "или сделайте это онлайн:",
+    "submitButton": "Оставить заявку"
+  },
+  "calculatorInf": "Калькулятор",
+  "calculatorPage": {
+    "title": "Таможенный калькулятор РБ",
+    "subtitle": "Учитывает пошлину, акциз, утильсбор, НДС и таможенный сбор",
+    "input": {
+      "engineVolume": "Объем двигателя, в см³",
+      "releaseDate": "Дата выпуска авто",
+      "carPrice": "Стоимость авто в EUR"
+    },
+    "checkbox": "Есть льготы (по Указу №140)",
+    "calculateButton": "Рассчитать",
+    "results": {
+      "duty": "Пошлина",
+      "excise": "Акциз",
+      "vat": "НДС",
+      "total": "Итог"
+    }
+  },
+  "company": {
+    "name": "ЭльКонТранс Плюс",
+    "services": "Таможенные услуги"
+  },
+  "contactCalculator": {
+    "questions": "Остались вопросы?",
+    "contactByPhone": "Свяжитесь с нами по номеру:",
+    "phone": "+375 (44) 535-00-52",
+    "orLeaveRequest": "или оставьте заявку онлайн",
+    "leaveRequestButton": "Оставить заявку"
   }
 }
