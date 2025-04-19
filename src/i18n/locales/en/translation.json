@@ -121,5 +121,55 @@
       "email": "email",
       "instagram": "inst"
     }
+  },
+  "navigation": {
+    "customs": "Clearance & Support",
+    "control": "Control & Inspections",
+    "logistics": "Logistics & Warehousing",
+    "certification": "Certification & Fees"
+  },
+  "breadcrumbs": {
+    "home": "Home",
+    "services": "Services"
+  },
+  "sections": {
+    "customs": {
+      "title": "Customs Clearance & Support",
+      "subtitle": "Full range of services for cargo declaration and legal support at customs.",
+      "points": [
+        "Personal clearance – fast import/export of personal belongings, parcels, and cars.",
+        "Customs clearance – document preparation, payment calculation, and declaration submission.",
+        "Customs value confirmation – protection against overestimated fees.",
+        "Foreign trade outsourcing – turnkey foreign economic activity management."
+      ],
+      "button": "Get a Quote"
+    },
+    "control": {
+      "title": "Control & Inspections",
+      "subtitle": "Professional assistance during customs inspections and checks.",
+      "pointsOne": "Customs inspection – procedure organization and minimizing cargo delays.",
+      "pointsTwo": "Customs audit – document review and legality check to reduce risks."
+    },
+    "button": "Get a Quote",
+    "logistics": {
+      "title": "Logistics & Warehousing",
+      "subtitle": "Reliable solutions for cargo storage and transportation.",
+      "button": "Get a Quote",
+      "pointsOne": "Warehouse services – temporary storage in customs warehouses in compliance with regulations.",
+      "pointsTwo": "Transport services (forwarder) – delivery, logistics, customs support of cargo."
+    },
+    "points": {
+      "customs": "Customs clearance for individuals – fast import/export of personal items, packages, and vehicles.",
+      "customs_declaration": "Customs declaration – preparation of documents, calculation of payments, and submission of declarations.",
+      "customs_value": "Confirmation of customs value – protection against inflated payments.",
+      "outsourcing_foreign_trade": "Foreign trade outsourcing – full management of foreign economic activity."
+    },
+    "certification": {
+      "title": "Certification & Fees",
+      "subtitle": "Assistance with obtaining permits and paying mandatory fees.",
+      "pointsOne": "Certification – issuing conformity certificates and import permits.",
+      "pointsTwo": "Recycling fee – calculation and payment for importing vehicles.",
+      "button": "Get a Quote"
+    }
   }
 }

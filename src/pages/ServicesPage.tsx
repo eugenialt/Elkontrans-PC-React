@@ -10,8 +10,11 @@ import imageSectionOneMob from "../assets/services/imageSectionOneMobe_two.png";
 import imageSectionTwoMob from "../assets/services/imageSectionTwoMobe_two.png";
 import imageSectionThreeMob from "../assets/services/imageSectionThreeMobe_two.png";
 import imageSectionFourMob from "../assets/services/imageSectionFourMobe_two.png";
+import { useTranslation } from "react-i18next";
 
 export const ServicesPage = () => {
+    const { t } = useTranslation();
+  
   const scrollToSection = (id: string) => {
     const element = document.getElementById(id);
     if (element) {
@@ -25,39 +28,39 @@ export const ServicesPage = () => {
           onClick={() => scrollToSection("customs")}
           className={styles.navButton}
         >
-          Оформление и сопровождение
+           {t("navigation.customs")}
         </button>
         <button
           onClick={() => scrollToSection("control")}
           className={styles.navButton}
         >
-          Контроль и проверки
+         {t("navigation.control")}
         </button>
         <button
           onClick={() => scrollToSection("logistics")}
           className={styles.navButton}
         >
-          Логистика и складирование
+          {t("navigation.logistics")}
         </button>
         <button
           onClick={() => scrollToSection("certification")}
           className={styles.navButton}
         >
-          Сертификация и сборы
+          {t("navigation.certification")}
         </button>
       </nav>
 
       <div className={styles.wrapperNav}>
-        <div className={styles.wrapperNavHome}>Главная</div>
+        <div className={styles.wrapperNavHome}> {t("breadcrumbs.home")}</div>
         <div className={styles.wrapperNavStrel}> - </div>
-        <div className={styles.wrapperNavNameLink}>Услуги</div>
+        <div className={styles.wrapperNavNameLink}>{t("breadcrumbs.services")}</div>
       </div>
 
       <section id="customs" className={styles.container}>
         <div className={styles.customsWrapper}>
           <div className={styles.section}>
             <div className={styles.title}>
-              Таможенное оформление и сопровождение
+            {t("sections.customs.title")}
             </div>
             <div className={styles.imgGridMobile}>
               <img
@@ -67,29 +70,24 @@ export const ServicesPage = () => {
               />
             </div>
             <div className={styles.subTitle}>
-              Полный комплекс услуг по декларированию грузов и юридическому
-              сопровождению на таможне.
+            {t("sections.customs.subtitle")}
             </div>
             <ul className={styles.ulContainer}>
               <li className={styles.ulTitle}>
-                Оформление физических лиц – быстрый ввоз/вывоз личных вещей,
-                посылок, авто.
+              {t("sections.points.customs")}
               </li>
               <li className={styles.ulTitle}>
-                Таможенное оформление – подготовка документов, расчёт платежей и
-                подача деклараций.
+              {t("sections.points.customs_declaration")}
               </li>
               <li className={styles.ulTitle}>
-                Подтверждение таможенной стоимости – защита от завышенных
-                платежей.
+              {t("sections.points.customs_value")}
               </li>
               <li className={styles.ulTitle}>
-                Аутсорсинг ВЭД – ведение внешнеэкономической деятельности "под
-                ключ".
+              {t("sections.points.outsourcing_foreign_trade")}
               </li>
             </ul>
             <a className={styles.linkStyle} href="#">
-              Узнать стоимость
+            {t("sections.button")}
             </a>
           </div>
 
@@ -117,22 +115,20 @@ export const ServicesPage = () => {
 
       <section id="control" className={styles.containerTwo}>
         <div className={styles.sectionTwo}>
-          <div className={styles.title}>Контроль и проверки</div>
+          <div className={styles.title}>{t("sections.control.title")}</div>
           <div className={styles.subTitle}>
-            Профессиональное сопровождение при таможенных проверках и досмотрах.
+          {t("sections.control.subtitle")}
           </div>
           <ul className={styles.ulContainer}>
             <li className={styles.ulTitle}>
-              Таможенный досмотр – организация процедуры и минимизация задержек
-              груза.
+            {t("sections.control.pointsOne")}
             </li>
             <li className={styles.ulTitle}>
-              Таможенный аудит – проверка документов и законности операций для
-              снижения рисков.
+            {t("sections.control.pointsTwo")}
             </li>
           </ul>
           <a className={styles.linkStyle} href="#">
-            Узнать стоимость
+          {t("sections.button")}
           </a>
         </div>
         <div className={styles.imageBlockTwo}>
@@ -162,22 +158,20 @@ export const ServicesPage = () => {
           </div>
 
           <div className={styles.flexDiv}>
-            <div className={styles.title}>Логистика и складирование</div>
+            <div className={styles.title}>{t("sections.logistics.title")}</div>
             <div className={styles.subTitle}>
-              Надежные решения для хранения и транспортировки грузов.
+            {t("sections.logistics.subtitle")}
             </div>
             <ul className={styles.ulContainer}>
               <li className={styles.ulTitle}>
-                Складские услуги – временное хранение на таможенных складах с
-                соблюдением норм.
+              {t("sections.logistics.pointsOne")}
               </li>
               <li className={styles.ulTitle}>
-                Транспортные услуги (экспедитора) – доставка, логистика,
-                таможенное сопровождение грузов.
+              {t("sections.logistics.pointsTwo")}
               </li>
             </ul>
             <a className={styles.linkStyle} href="#">
-              Узнать стоимость
+            {t("sections.button")}
             </a>
           </div>
         </div>
@@ -206,23 +200,20 @@ export const ServicesPage = () => {
           </div>
 
           <div className={styles.flexDivFour}>
-            <div className={styles.title}>Сертификация и сборы</div>
+            <div className={styles.title}> {t("sections.certification.title")}</div>
             <div className={styles.subTitle}>
-              Помощь в получении разрешительных документов и уплате обязательных
-              платежей.
+            {t("sections.certification.subtitle")}
             </div>
             <ul className={styles.ulContainer}>
               <li className={styles.ulTitle}>
-                Сертификация – оформление сертификатов соответствия и разрешений
-                на ввоз.
+              {t("sections.certification.pointsOne")}
               </li>
               <li className={styles.ulTitle}>
-                Утилизационный сбор – расчет и оплата сбора для ввоза
-                транспортных средств.
+              {t("sections.certification.pointsTwo")}
               </li>
             </ul>
             <a className={styles.linkStyle} href="#">
-              Узнать стоимость
+            {t("sections.button")}
             </a>
           </div>
         </div>
