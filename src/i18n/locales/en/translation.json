@@ -171,5 +171,30 @@
       "pointsTwo": "Recycling fee – calculation and payment for importing vehicles.",
       "button": "Get a Quote"
     }
+  },
+  "navigationPage": {
+    "home": "Home",
+    "separator": "-",
+    "about": "About Us"
+  },
+  "intro": {
+    "subtitle": "Customs Services",
+    "title": "ElKonTrans Plus",
+    "description": "We started our journey in 2003 with wholesale trade and international freight transportation. Over nearly two decades of operation, a small private enterprise has grown into a successful, dynamically developing multi-profile company that does not rest on its laurels and continues to improve."
+  },
+  "team": {
+    "title": "Expert Team",
+    "description": "Our team is a blend of experience, professionalism, and in-depth understanding of all aspects of the customs process. We employ specialists who have spent many years honing their knowledge in international trade and customs legislation."
+  },
+  "today": {
+    "title": "Today we have:",
+    "points": "6 branches providing services in the field of customs",
+    "pointsOne": "a transport, logistics, and forwarding department",
+    "pointsTwo": "a division engaged in obtaining permits for import/export of goods",
+    "pointsTree": "a branch of warehouse logistics and preliminary customs inspection"
+  },
+  "bottomSection": {
+    "title": "Fast and Reliable",
+    "description": "Our team works quickly and cohesively, allowing even complex tasks to be resolved in the shortest possible time. We have developed efficient processes and implemented modern technologies so that every stage runs without delays."
   }
 }
