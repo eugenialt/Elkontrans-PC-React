@@ -38,7 +38,7 @@ export const Header = () => {
 
   const handleNavigate = (path: string) => {
     navigate(path);
-    setIsMenuOpen(false); // закрыть меню после перехода
+    setIsMenuOpen(false);
   };
 
   return (

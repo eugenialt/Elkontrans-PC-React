@@ -54,7 +54,7 @@ export const bigText = style({
 export const blueColor = style({
   color: "blue",
   padding: 0,
-  margin: 0,
+  margin: "0 15px 0 0",
 });
 
 export const containerToblockGrayFirsSection = style({

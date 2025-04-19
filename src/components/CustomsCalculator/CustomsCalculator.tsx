@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import * as styles from "../../shared/styles/calculator.css";
 import dutyRates from "../../config/dutyRates.json";
+import { useTranslation } from "react-i18next";
 
 interface Result {
   dutyEUR: string;
@@ -16,6 +17,7 @@ export const CustomsCalculator: React.FC = () => {
   const [exchangeRate, setExchangeRate] = useState<number | null>(null);
   const [isPrivileged, setIsPrivileged] = useState(false);
   const [result, setResult] = useState<Result | null>(null);
+  const { t } = useTranslation();
 
   // Автоподгрузка курса с API НБ РБ
   useEffect(() => {
@@ -68,16 +70,14 @@ export const CustomsCalculator: React.FC = () => {
   return (
     <div className={styles.container}>
       <div className={styles.leftPanel}>
-        <div className={styles.title}>Таможенный калькулятор РБ</div>
-        <div className={styles.subtitle}>
-          Учитывает пошлину, акциз, утильсбор, НДС и таможенный сбор
-        </div>
+        <div className={styles.title}>{t("calculator.title")}</div>
+        <div className={styles.subtitle}>{t("calculator.subtitle")}</div>
       </div>
 
       <div className={styles.rightPanel}>
         <input
           className={styles.input}
-          placeholder="Объем двигателя, в см³"
+          placeholder={t("calculator.engineVolume")}
           value={engineVolume}
           onChange={(e) => setEngineVolume(e.target.value)}
         />
@@ -92,7 +92,7 @@ export const CustomsCalculator: React.FC = () => {
 
         <input
           className={styles.input}
-          placeholder="Стоимость авто в EUR"
+          placeholder={t("calculator.carPrice")}
           value={carPrice}
           onChange={(e) => setCarPrice(e.target.value)}
         />
@@ -104,28 +104,32 @@ export const CustomsCalculator: React.FC = () => {
               checked={isPrivileged}
               onChange={() => setIsPrivileged(!isPrivileged)}
             />
-            Есть льготы (по Указу №140)
+            {t("calculator.privileged")}
           </label>
 
           <button className={styles.button} onClick={calculate}>
-            Рассчитать
+            {t("calculator.calculate")}
           </button>
         </div>
 
         {result && (
           <div className={styles.result}>
             <div>
-              Пошлина: <span className={styles.link}>{result.dutyEUR} EUR</span>
+              {t("calculator.duty")}{" "}
+              <span className={styles.link}>{result.dutyEUR} EUR</span>
             </div>
             <div>
-              Акциз: <span className={styles.link}>{result.exciseEUR} EUR</span>
+              {t("calculator.excise")}{" "}
+              <span className={styles.link}>{result.exciseEUR} EUR</span>
             </div>
             <div>
-              НДС: <span className={styles.link}>{result.vatBYN} BYN</span>
+              {t("calculator.vat")}
+              <span className={styles.link}>{result.vatBYN} BYN</span>
             </div>
             <div>
               <strong>
-                Итог: <span className={styles.link}>{result.totalBYN} BYN</span>
+                {t("calculator.total")}
+                <span className={styles.link}>{result.totalBYN} BYN</span>
               </strong>
             </div>
           </div>

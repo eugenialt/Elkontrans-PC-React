@@ -5,5 +5,121 @@
     "about": "About Us",
     "contacts": "Contacts",
     "calculator": "Calculator"
+  },
+  "home": {
+    "all": "All",
+    "customs_services": "customs services —",
+    "one_available": "from one reliable partner",
+    "experience": "More than 20 years of experience",
+    "services_offered": "Provision of services in the field of customs affairs",
+    "service_partner": "Reliable partner in the field of customs",
+    "experienceTwo": {
+      "title": "Over 20 years of simplifying and optimizing customs processes",
+      "text": "ElConTrans is a reliable partner in the world of international trade. We have highly qualified specialists who are always ready to support our clients at any time."
+    },
+    "head": {
+      "heidingSectionFive": "Reviews about us"
+    },
+    "services": {
+      "title": "Services",
+      "link": "Learn more",
+      "description": "We offer a full range of customs services — from documentation and control to logistics and certification. Focus on your business while we handle the bureaucracy."
+    },
+    "cards": {
+      "01": "A team of experts with deep customs knowledge",
+      "02": "Tailored solutions for every client",
+      "03": "Prompt service with guaranteed quality at every stage"
+    },
+    "servicesList": {
+      "01": "Customs clearance and support",
+      "02": "Inspections and audits",
+      "03": "Logistics and warehousing",
+      "04": "Certification and additional fees"
+    }
+  },
+  "button": {
+    "bid": "Leave a request"
+  },
+  "reviews": {
+    "anna": {
+      "name": "Anna",
+      "location": "Minsk",
+      "rating": "5.0",
+      "time": "5 hours",
+      "city": "Minsk",
+      "text": "Amazing service! All questions about customs documentation were solved promptly and professionally. The company's staff really knows their job."
+    },
+    "viktor": {
+      "name": "Viktor",
+      "location": "Gomel",
+      "rating": "4.0",
+      "time": "1 day",
+      "city": "Minsk",
+      "text": "Clear work, minimum paperwork, always helps with the registration of complex cargo. Prices are reasonable, deadlines are met."
+    },
+    "elena": {
+      "name": "Elena",
+      "location": "Brest",
+      "rating": "5.0",
+      "time": "3 days",
+      "city": "Minsk",
+      "text": "I am impressed by the team's level of competence! Great consultation on all issues and timely assistance. I recommend!"
+    },
+    "aleksei": {
+      "name": "Aleksei",
+      "location": "Vitebsk",
+      "rating": "5.0",
+      "time": "2 days",
+      "city": "Minsk",
+      "text": "The services were provided at the highest level: documents were processed quickly, without unnecessary bureaucracy. I am very satisfied with the cooperation."
+    }
+  },
+  "calculator": {
+    "title": "Customs Calculator",
+    "subtitle": "Takes into account duties, excise tax, recycling fee, VAT, and customs fee",
+    "engineVolume": "Engine volume, in cm³",
+    "releaseDate": "Car release date",
+    "carPrice": "Car price in EUR",
+    "privileged": "There are benefits (by Decree No. 140)",
+    "calculate": "Calculate",
+    "duty": "Duty",
+    "excise": "Excise",
+    "vat": "VAT",
+    "total": "Total"
+  },
+  "result": {
+    "duty": "Duty:",
+    "excise": "Excise:",
+    "vat": "VAT:",
+    "total": "Total:"
+  },
+  "contacts": {
+    "title": "Our Contacts",
+    "addressLabel": "Address:",
+    "address": "Minsk",
+    "toAdress": "Timiryazeva Street, 114",
+    "workingHoursLabel": "Working Hours:",
+    "workingHours": "Mon – Fri: 8:00 AM to 6:00 PM"
+  },
+  "footer": {
+    "logoAlt": "image",
+    "logoText": "ElConTrans Plus",
+    "Home": "Home",
+    "Services": "Services",
+    "AboutUs": "About Us",
+    "Contacts": "Contacts",
+    "Calculator": "Calculator",
+    "privacy": "Privacy Policy",
+    "company": "LLC 'ElConTrans Plus'",
+    "navigation": "Navigation",
+    "contacts": "Contacts",
+    "phone": "Phone: +375 (44) 535-00-52",
+    "email": "Email: elcontransplus@gmail.com",
+    "unp": "UNP: 590723106",
+    "icons": {
+      "phone": "phone",
+      "email": "email",
+      "instagram": "inst"
+    }
   }
 }

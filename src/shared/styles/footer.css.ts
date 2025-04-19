@@ -139,6 +139,7 @@ export const columnTitle = style({
 
 export const list = style({
   listStyle: "none",
+  cursor:"pointer",
   padding: 0,
   margin: 0,
   color: "#828282",

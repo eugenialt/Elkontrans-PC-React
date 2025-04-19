@@ -1,3 +1,4 @@
+import { useTranslation } from "react-i18next";
 import {
   info,
   label,
@@ -8,20 +9,21 @@ import {
 import { Yandex } from "./Yandex";
 
 export const ContactsSection = () => {
+    const { t } = useTranslation();
   return (
     <section className={wrapper}>
       <div className={info}>
-        <h2 className={title}>Наши контакты</h2>
+        <h2 className={title}>{t("contacts.title")}</h2>
 
-        <div className={label}>Адрес:</div>
+        <div className={label}>{t("contacts.addressLabel")}</div>
         <div className={text}>
-          г. Минск,
+        {t("contacts.address")}
           <br />
-          улица Тимирязева, 114
+          {t("contacts.toAdress")}
         </div>
 
-        <div className={label}>Режим работы:</div>
-        <div className={text}>Пн – Пт: с 8:00 до 18:00</div>
+        <div className={label}>  {t("contacts.workingHoursLabel")}</div>
+        <div className={text}>{t("contacts.workingHours")}</div>
       </div>
 
       <Yandex />

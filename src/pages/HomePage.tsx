@@ -1,8 +1,8 @@
 import React from "react";
-// import { useTranslation } from "react-i18next";
+import { useTranslation } from "react-i18next";
 import secondBlockFoto from "../assets/home/secondBlockImage.png";
 import { CustomsCalculator } from "../components/CustomsCalculator/CustomsCalculator";
-import imageONE from "../assets/services/imageSectionOne_OneOne.svg"
+import imageONE from "../assets/services/imageSectionOne_OneOne.svg";
 import {
   arrowButton,
   arrowNext,
@@ -62,80 +62,59 @@ import {
 } from "../shared/styles/homeStyles.css";
 import { useState } from "react";
 import { ContactsSection } from "../components/ContactsSection/ContactsSection";
-const cardsData = [
-  {
-    number: "01",
-    text: "Команда экспертов с глубокими знаниями в области таможенного дела",
-  },
-  {
-    number: "02",
-    text: "Решения, соответствующие потребностям каждого клиента",
-  },
-  {
-    number: "03",
-    text: "Оперативная работа с гарантией качества на всех этапах",
-  },
-];
-
-const services = [
-  {
-    id: "01",
-    title: "Таможенное оформление и сопровождение",
-    image: imageONE,
-  },
-  {
-    id: "02",
-    title: "Контроль и проверки",
-  },
-  {
-    id: "03",
-    title: "Логистика и складирование",
-  },
-  {
-    id: "04",
-    title: "Сертификация и дополнительные сборы",
-  },
-];
-
-const reviews = [
-  {
-    name: "Анна",
-    location: "Минск",
-    rating: 5.0,
-    time: "5 часов",
-    city: "минск",
-    text: "Потрясающий сервис! Все вопросы по оформлению таможенной документации были решены оперативно и профессионально. Сотрудники компании действительно знают своё дело.",
-  },
-  {
-    name: "Виктор",
-    location: "Гомель",
-    rating: 4.0,
-    time: "1 день",
-    city: "минск",
-    text: "Четкая работа, минимум бумажной волокиты, всегда помогают с оформлением сложных грузов. Цены адекватные, сроки соблюдают.",
-  },
-  {
-    name: "Елена",
-    location: "Брест",
-    rating: 5.0,
-    time: "3 дня",
-    city: "минск",
-    text: "Я впечатлена уровнем компетентности команды! Отличная консультация по всем вопросам и своевременная помощь. Рекомендую!",
-  },
-  {
-    name: "Алексей",
-    location: "Витебск",
-    rating: 5.0,
-    time: "2 дня",
-    city: "минск",
-    text: "Услуги были оказаны на высшем уровне: документы оформили быстро, без лишней волокиты. Очень доволен сотрудничеством.",
-  },
-];
 
 export const HomePage: React.FC = () => {
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
-
   const [index, setIndex] = useState(0);
+  const { t } = useTranslation();
+
+  const cardsData = [
+    { number: "01", text: t("home.cards.01") },
+    { number: "02", text: t("home.cards.02") },
+    { number: "03", text: t("home.cards.03") },
+  ];
+
+  const services = [
+    { id: "01", title: t("home.servicesList.01"), image: imageONE },
+    { id: "02", title: t("home.servicesList.02") },
+    { id: "03", title: t("home.servicesList.03") },
+    { id: "04", title: t("home.servicesList.04") },
+  ];
+
+  const reviews = [
+    {
+      name: t("reviews.anna.name"),
+      location: t("reviews.anna.location"),
+      rating: 5.0,
+      time: t("reviews.anna.time"),
+      city: t("reviews.anna.city"),
+      text: t("reviews.anna.text"),
+    },
+    {
+      name: t("reviews.viktor.name"),
+      location: t("reviews.viktor.location"),
+      rating: 4.0,
+      time: t("reviews.viktor.time"),
+      city: t("reviews.viktor.city"),
+      text: t("reviews.viktor.text"),
+    },
+    {
+      name: t("reviews.elena.name"),
+      location: t("reviews.elena.location"),
+      rating: 5.0,
+      time: t("reviews.elena.time"),
+      city: t("reviews.elena.city"),
+      text: t("reviews.elena.text"),
+    },
+    {
+      name: t("reviews.aleksei.name"),
+      location: t("reviews.aleksei.location"),
+      rating: 5.0,
+      time: t("reviews.aleksei.time"),
+      city: t("reviews.aleksei.city"),
+      text: t("reviews.aleksei.text"),
+    },
+  ];
 
   const next = () => {
     setIndex((prev) => (prev + 1 < reviews.length ? prev + 1 : prev));
@@ -151,46 +130,38 @@ export const HomePage: React.FC = () => {
         <div className={firstSectionContainer}>
           <div className={firstBlockSection}>
             <div className={bigText}>
-              Все <span className={blueColor}>таможенные услуги —</span>
-              от одного надёжного партнёра.
+              {t("home.all")}{" "}
+              <span className={blueColor}>{t("home.customs_services")}</span>
+              {t("home.one_available")}
             </div>
             <div className={containerToblockGrayFirsSection}>
               <div className={blockGrayFirsSection}>
-                <div className={textGray}>
-                  Более чем 20-ти летний опыт работы
-                </div>
+                <div className={textGray}>{t("home.experience")}</div>
               </div>
               <div className={blockGrayFirsSection}>
-                <div className={textGray}>
-                  Оказание услуг в сфере таможенного дела
-                </div>
+                <div className={textGray}>{t("home.services_offered")}</div>
               </div>
               <div className={blockGrayFirsSection}>
-                <div className={textGray}>
-                  Надежный партнер в области таможни
-                </div>
+                <div className={textGray}>{t("home.service_partner")}</div>
               </div>
-              <button className={bigButton}>Оставить заявку</button>
+              <button className={bigButton}> {t("button.bid")}</button>
             </div>
           </div>
           <div className={secondBlockSection}>
-            <img className={secondBlockFotoFirst} src={secondBlockFoto} alt="картинка" />
+            <img
+              className={secondBlockFotoFirst}
+              src={secondBlockFoto}
+              alt="картинка"
+            />
           </div>
-          
         </div>
       </section>
 
       <section className={homeSecondSection}>
         <div className={imageContainer}>
           <div className={overlayBox}>
-            <h2 className={overlayTitle}>
-              Более 20-ти лет упрощаем и оптимизируем таможенные процессы
-            </h2>
-            <p className={overlayText}>
-              ЭльКонТранс — это надёжный партнёр в мире международной торговли.
-              У нас трудятся высококвалифицированные специалисты, которые готовы
-              прийти на помощь нашим клиентам в любой момент.
-            </p>
+            <h2 className={overlayTitle}>{t("home.experienceTwo.title")}</h2>
+            <p className={overlayText}>{t("home.experienceTwo.text")}</p>
           </div>
         </div>
       </section>
@@ -228,14 +199,10 @@ export const HomePage: React.FC = () => {
       <section className={fourSectionServices}>
         <div className={fourSectionServicesContainerMain}>
           <div className={fourSectionServicesContainerLittle}>
-            <div className={textNameFirst}>Услуги</div>
-            <div className={linkTextName}>Узнать подробнее</div>
+            <div className={textNameFirst}>{t("home.services.title")}</div>
+            <div className={linkTextName}>{t("home.services.link")}</div>
           </div>
-          <div className={textSection}>
-            Мы предоставляем полный спектр таможенных услуг — от оформления и
-            контроля до логистики и сертификации. Работайте спокойно, а всю
-            бюрократию мы берём на себя.
-          </div>
+          <div className={textSection}>{t("home.services.description")}</div>
         </div>
 
         <div className={grid}>
@@ -271,7 +238,7 @@ export const HomePage: React.FC = () => {
 
       <div className={wrapper}>
         <div className={headerRow}>
-          <div className={heading}>Отзывы о нас</div>
+          <div className={heading}>{t("home.head.heidingSectionFive")}</div>
           <div className={navButtons}>
             <button className={arrowButton} onClick={prev}>
               ←
@@ -283,7 +250,7 @@ export const HomePage: React.FC = () => {
         </div>
         <div
           className={list}
-          style={{ transform: `translateX(-${index * 296}px)` }} // 280px card + 16px gap
+          style={{ transform: `translateX(-${index * 296}px)` }}
         >
           {reviews.map((review, i) => (
             <div className={cardnew} key={i}>
