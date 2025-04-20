@@ -2,6 +2,7 @@ import React from "react";
 import { useTranslation } from "react-i18next";
 import secondBlockFoto from "../assets/home/secondBlockImage.png";
 import { CustomsCalculator } from "../components/CustomsCalculator/CustomsCalculator";
+import star from "../assets/home/stars.svg"
 import imageONE from "../assets/services/imageSectionOne_OneOne.svg";
 import {
   arrowButton,
@@ -53,6 +54,7 @@ import {
   secondWrapp,
   sectionThirdCards,
   sectionThirdCardsStyle,
+  starImg,
   text,
   textGray,
   textNameFirst,
@@ -262,7 +264,7 @@ export const HomePage: React.FC = () => {
                 <div className={thirdWrapp}>
                   <div className={rating}>
                     <div className={ratingLeft}>
-                      <span className={rating}>★</span>
+                      <img src={star} alt="звезда" className={starImg} />
                       <span className={ratingValue}>
                         {review.rating.toFixed(1)}
                       </span>

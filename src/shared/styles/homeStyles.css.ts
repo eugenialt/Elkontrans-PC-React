@@ -654,3 +654,12 @@ export const thirdWrapp = style({
   justifyContent: "center",
   alignItems: "center",
 });
+
+export const starImg = style({
+  "@media": {
+    "screen and (max-width: 768px)": {
+      width:18,
+      height:18,
+    },
+  },
+})
