@@ -305,6 +305,7 @@ export const cardHovered = style({
 export const cardsNumber = style({
   fontSize: 60,
   fontWeight: 500,
+  fontFamily:"Moderustic",
   color: "transparent",
   WebkitTextStroke: "2px #1B18CB",
   transition: "color 0.3s ease, -webkit-text-stroke 0.3s ease",
@@ -322,6 +323,11 @@ export const cardsNumber = style({
 export const cardsNumberHovered = style({
   WebkitTextStroke: "2px #FFFFFF",
 });
+
+export const cardNumberWhite = style({
+  color: 'white !important',
+});
+
 
 export const cardsTextHoverd = style({
   color: "white",

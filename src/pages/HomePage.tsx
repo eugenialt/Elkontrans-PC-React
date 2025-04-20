@@ -2,7 +2,7 @@ import React from "react";
 import { useTranslation } from "react-i18next";
 import secondBlockFoto from "../assets/home/secondBlockImage.png";
 import { CustomsCalculator } from "../components/CustomsCalculator/CustomsCalculator";
-import star from "../assets/home/stars.svg"
+import star from "../assets/home/stars.svg";
 import imageONE from "../assets/services/imageSectionOne_OneOne.svg";
 import {
   arrowButton,
@@ -16,6 +16,7 @@ import {
   cardHovered,
   cardnew,
   cardNumber,
+  cardNumberWhite,
   cards,
   cardsNumber,
   cardsNumberHovered,
@@ -225,7 +226,13 @@ export const HomePage: React.FC = () => {
                 }
               >
                 <div className={cardContent}>
-                  <span className={cardNumber}>{service.id}</span>
+                  <span
+                    className={`${cardNumber} ${
+                      isImageCard ? cardNumberWhite : ""
+                    }`}
+                  >
+                    {service.id}
+                  </span>
                   <div className={cardText}>{service.title}</div>
                 </div>
               </div>
