@@ -162,7 +162,7 @@ export const Header = () => {
               <a href="/privacy-policy" style={{ color: "#666"}}>
               {t("footer.privacy")}
               </a>
-              <div>ИП Lorem ipsum</div>
+              <div>{t("ip")}</div>
             </div>
           </div>
         </div>
