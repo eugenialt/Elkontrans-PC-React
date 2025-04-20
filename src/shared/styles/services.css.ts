@@ -139,7 +139,7 @@ export const sectionThree = style({
     "screen and (max-width: 768px)": {
       padding:0
     },
-    "screen and (min-width: 1480px)": {
+    "screen and (min-width: 1900px)": {
       gap:238
     },
   },
@@ -256,8 +256,8 @@ export const imageBlock = style({
     "screen and (max-width: 768px)": {
       display:"none"
     },
-    "screen and (min-width: 1480px)": {
-     width:"auto"
+    "screen and (min-width: 1700px)": {
+     width:"740px"
     },
   },
 });

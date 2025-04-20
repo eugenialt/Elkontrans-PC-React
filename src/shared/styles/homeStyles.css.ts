@@ -28,7 +28,7 @@ export const secondBlockFotoFirst = style({
     "screen and (max-width: 768px)": {
       width:"100%",
     },
-    "screen and (min-width: 1480px)": {
+    "screen and (min-width: 1900px)": {
       width:780,
       height:830,
     },
@@ -46,7 +46,7 @@ export const bigText = style({
       padding: "64px 16px 24px 16px",
       textAlign: "center",
     },
-    "screen and (min-width: 1480px)": {
+    "screen and (min-width: 1600px)": {
       padding: "178px 278px 32px 58px",
     },
   },
@@ -69,6 +69,9 @@ export const containerToblockGrayFirsSection = style({
       padding: "0 16px",
       gap: 10,
     },
+    "screen and (min-width: 1480px)": {
+      padding:"0 80px 0 56px  "
+    },
   },
 });
 
@@ -86,7 +89,7 @@ export const blockGrayFirsSection = style({
     "screen and (max-width: 768px)": {
       marginBottom: 15,
     },
-    "screen and (min-width: 1480px)": {
+    "screen and (min-width: 1900px)": {
       width:239,
       height:112
     },
@@ -102,7 +105,7 @@ export const textGray = style({
     "screen and (max-width: 768px)": {
       fontSize:12,
     },
-    "screen and (min-width: 1480px)": {
+    "screen and (min-width: 1900px)": {
       fontSize:20
     },
   },
@@ -135,7 +138,7 @@ export const firstBlockSection = style({
   display: "flex",
   flexDirection: "column",
   "@media": {
-  "screen and (min-width: 1480px)": {
+  "screen and (min-width: 1900px)": {
       flex:"none",
       width:930,
       height:825,
@@ -194,7 +197,7 @@ export const overlayBox = style({
       padding:24,
       width:"80%",
     },
-    "screen and (min-width: 1480px)": {
+    "screen and (min-width: 1900px)": {
       top:"12%"
     },
   
@@ -208,7 +211,7 @@ export const overlayTitle = style({
     "screen and (max-width: 768px)": {
       fontSize:20,
     },
-    "screen and (min-width: 1480px)": {
+    "screen and (min-width: 1900px)": {
       fontSize:38,
     },
   },
@@ -222,7 +225,7 @@ export const overlayText = style({
     "screen and (max-width: 768px)": {
       fontSize:14,
     },
-    "screen and (min-width: 1480px)": {
+    "screen and (min-width: 1900px)": {
       fontSize:24,
     },
   },
@@ -263,7 +266,7 @@ export const cardsText = style({
       fontSize:16,
       padding:"0 19px"
     },
-    "screen and (min-width: 1480px)": {
+    "screen and (min-width: 1900px)": {
      fontSize:24,
     },
   },
@@ -286,7 +289,7 @@ export const cards = style({
       marginBottom:24, 
       width:"100%", 
     },
-    "screen and (min-width: 1480px)": {
+    "screen and (min-width: 1600px)": {
       width:561,
       height:278
     },
@@ -308,7 +311,7 @@ export const cardsNumber = style({
     "screen and (max-width: 768px)": {
       fontSize:48,
     },
-    "screen and (min-width: 1480px)": {
+    "screen and (min-width: 1900px)": {
       fontSize:72,
     },
   },
@@ -358,7 +361,7 @@ export const textNameFirst = style({
     "screen and (max-width: 768px)": {
       fontSize:20,
     },
-    "screen and (min-width: 1480px)": {
+    "screen and (min-width: 1900px)": {
       fontSize:38 ,
     },
   },
@@ -385,7 +388,7 @@ export const textSection = style({
     "screen and (max-width: 768px)": {
      display:"none",
     },
-    "screen and (min-width: 1480px)": {
+    "screen and (min-width: 1900px)": {
       fontSize:24,
     },
   },
@@ -402,7 +405,7 @@ export const grid = style({
      display:"block",
      padding:0, 
     },
-    "screen and (min-width: 1480px)": {
+    "screen and (min-width: 1900px)": {
       padding: "0 0 0 680px",    },
   },
 });
@@ -516,7 +519,7 @@ export const cardnew = style({
       width:160,
       height:198,
     },
-    "screen and (min-width: 1480px)": {
+    "screen and (min-width: 1900px)": {
       width:539,
       height:408,
     },
