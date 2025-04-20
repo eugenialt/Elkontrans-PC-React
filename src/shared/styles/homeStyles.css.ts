@@ -153,6 +153,7 @@ export const secondBlockSection = style({
 
 export const homeSecondSection = style({
   padding: "0 96px 45px 96px",
+  opacity: 0.9,
   "@media": {
     "screen and (max-width: 768px)": {
      padding:"0 0 44px 0"

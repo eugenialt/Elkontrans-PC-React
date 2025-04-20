@@ -267,6 +267,7 @@ export const imgSmall = style({
 // Section four
 export const homeSecondSection = style({
   padding: "0 0 44px 0",
+  opacity: 0.9,
   "@media": {
     "screen and (max-width: 768px)": {
       padding: "0 0 44px ",
