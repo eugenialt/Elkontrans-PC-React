@@ -7,6 +7,7 @@ import imageONE from "../assets/services/imageSectionOne_OneOne.svg";
 import {
   arrowButton,
   arrowNext,
+  bigButton,
   bigText,
   blockGrayFirsSection,
   blueColor,
@@ -65,6 +66,7 @@ import {
 import { useState } from "react";
 import { ContactsSection } from "../components/ContactsSection/ContactsSection";
 import { BitrixForm } from "../components/BitrixForm/BitrixForm";
+import { useNavigate } from "react-router-dom";
 
 export const HomePage: React.FC = () => {
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
@@ -126,7 +128,12 @@ export const HomePage: React.FC = () => {
   const prev = () => {
     setIndex((prev) => (prev - 1 >= 0 ? prev - 1 : prev));
   };
-  const [isFormVisible, setIsFormVisible] = useState(false);
+
+  const [isFormVisible, setFormVisible] = useState(false);
+
+  const handleButtonClick = () => {
+    setFormVisible(true);
+  };
 
   return (
     <>
@@ -148,10 +155,11 @@ export const HomePage: React.FC = () => {
               <div className={blockGrayFirsSection}>
                 <div className={textGray}>{t("home.service_partner")}</div>
               </div>
-              <button onClick={() => setIsFormVisible(true)}>
-                Открыть форму
+              <button className={bigButton} onClick={handleButtonClick}>
+                ЗАКАЗАТЬ ЗВОНОК
               </button>
-              <BitrixForm isVisible={isFormVisible} />
+
+              {isFormVisible && <BitrixForm isVisible={isFormVisible} />}
             </div>
           </div>
           <div className={secondBlockSection}>
@@ -217,6 +225,12 @@ export const HomePage: React.FC = () => {
             const isWide = index === 0 || index === 3;
             const isImageCard = index === 0;
 
+            const navigate = useNavigate();
+
+            const handleCardClick = () => {
+              navigate(`/services#${service.id}`);
+            };
+
             return (
               <div
                 key={service.id}
@@ -228,6 +242,7 @@ export const HomePage: React.FC = () => {
                     ? { backgroundImage: `url(${service.image})` }
                     : {}
                 }
+                onClick={handleCardClick} 
               >
                 <div className={cardContent}>
                   <span

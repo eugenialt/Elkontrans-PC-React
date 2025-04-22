@@ -120,6 +120,7 @@ export const bigButton = style({
   fontFamily: "Moderustic, sans-serif",
   borderRadius: 100,
   borderColor: "transparent",
+  cursor:"pointer",
   "@media": {
     "screen and (max-width: 768px)": {
       width:186,
@@ -422,6 +423,7 @@ export const cardWide = style({
 });
 
 export const card = style({
+  cursor:"pointer",
   border: "1px solid #e0e0e0",
   borderRadius: "16px",
   padding: "24px 25px",

@@ -11,39 +11,58 @@ import imageSectionTwoMob from "../assets/services/imageSectionTwoMobe_two.png";
 import imageSectionThreeMob from "../assets/services/imageSectionThreeMobe_two.png";
 import imageSectionFourMob from "../assets/services/imageSectionFourMobe_two.png";
 import { useTranslation } from "react-i18next";
+import { useEffect } from "react";
+import { useLocation } from "react-router-dom";
 
 export const ServicesPage = () => {
     const { t } = useTranslation();
   
-  const scrollToSection = (id: string) => {
-    const element = document.getElementById(id);
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth" });
-    }
-  };
+    const location = useLocation(); // Получаем текущий URL
+
+    const scrollToSection = (id: string) => {
+      const element = document.getElementById(id);
+      if (element) {
+        element.scrollIntoView({ behavior: "smooth" });
+      }
+    };
+  
+    useEffect(() => {
+      // Извлекаем ID из хеша URL, например, #customs
+      const sectionId = location.hash.replace("#", "");
+  
+      // Если в URL есть хеш (например, #customs), прокручиваем до соответствующего раздела
+      if (sectionId) {
+        const timer = setTimeout(() => {
+          scrollToSection(sectionId);
+        }, 200); // Используем таймер, чтобы дождаться рендера страницы
+  
+        return () => clearTimeout(timer); // Очистка таймера при изменении хеша
+      }
+    }, [location]);  
+  
   return (
     <>
       <nav className={styles.nav}>
         <button
-          onClick={() => scrollToSection("customs")}
+          onClick={() => scrollToSection("01")}
           className={styles.navButton}
         >
            {t("navigation.customs")}
         </button>
         <button
-          onClick={() => scrollToSection("control")}
+          onClick={() => scrollToSection("02")}
           className={styles.navButton}
         >
          {t("navigation.control")}
         </button>
         <button
-          onClick={() => scrollToSection("logistics")}
+          onClick={() => scrollToSection("03")}
           className={styles.navButton}
         >
           {t("navigation.logistics")}
         </button>
         <button
-          onClick={() => scrollToSection("certification")}
+          onClick={() => scrollToSection("04")}
           className={styles.navButton}
         >
           {t("navigation.certification")}
@@ -56,7 +75,7 @@ export const ServicesPage = () => {
         <div className={styles.wrapperNavNameLink}>{t("breadcrumbs.services")}</div>
       </div>
 
-      <section id="customs" className={styles.container}>
+      <section id="01" className={styles.container}>
         <div className={styles.customsWrapper}>
           <div className={styles.section}>
             <div className={styles.title}>
@@ -113,7 +132,7 @@ export const ServicesPage = () => {
         </div>
       </section>
 
-      <section id="control" className={styles.containerTwo}>
+      <section id="02" className={styles.containerTwo}>
         <div className={styles.sectionTwo}>
           <div className={styles.title}>{t("sections.control.title")}</div>
           <div className={styles.subTitle}>
@@ -147,7 +166,7 @@ export const ServicesPage = () => {
         />
       </div>
 
-      <section id="logistics" className={styles.containerThree}>
+      <section id="03" className={styles.containerThree}>
         <div className={styles.sectionThree}>
           <div className={styles.imageBlock}>
             <img
@@ -184,7 +203,7 @@ export const ServicesPage = () => {
         />
       </div>
 
-      <section id="certification" className={styles.containerThree}>
+      <section id="04" className={styles.containerThree}>
         <div className={styles.sectionThree}>
           <div className={styles.imgGridFlex}>
             <img

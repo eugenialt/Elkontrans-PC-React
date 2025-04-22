@@ -5,7 +5,6 @@ declare global {
   interface Window {
     b24form?: {
       forms?: { open?: () => void; close?: () => void }[];
-      ready?: (cb: () => void) => void;
     };
   }
 }
@@ -22,7 +21,6 @@ export const BitrixForm = ({ isVisible }: BitrixFormProps) => {
     if (scriptAdded.current) return;
     scriptAdded.current = true;
 
-    // Вставка скрипта из Bitrix
     const script = document.createElement("script");
     script.dataset.b24Form = "auto/9/epdg9u";
     script.dataset.skipMoving = "true";
@@ -31,34 +29,45 @@ export const BitrixForm = ({ isVisible }: BitrixFormProps) => {
       ((Date.now() / 180000) | 0);
     script.async = true;
 
+    script.onload = () => {
+      console.log("Bitrix форма загружена");
+
+      const tryAttach = () => {
+        const form = document.querySelector(".b24-form");
+        if (form && formRef.current && !formRef.current.contains(form)) {
+          formRef.current.appendChild(form);
+          console.log("✅ Bitrix форма добавлена в DOM");
+        }
+
+        if (isVisible && window.b24form?.forms?.[0]) {
+          window.b24form.forms[0].open?.();
+        }
+      };
+
+      const interval = setInterval(() => {
+        tryAttach();
+
+        if (window.b24form?.forms?.[0]) {
+          clearInterval(interval);
+        }
+      }, 300);
+
+      setTimeout(() => clearInterval(interval), 10000);
+    };
+
     document.head.appendChild(script);
   }, []);
 
   useEffect(() => {
     if (!isVisible) {
+      console.log("❌ Закрываю форму");
       window.b24form?.forms?.[0]?.close?.();
-      return;
-    }
-
-    const interval = setInterval(() => {
-      const form = document.querySelector(".b24-form");
-      if (form && formRef.current && !formRef.current.contains(form)) {
-        formRef.current.appendChild(form);
-      }
-
+    } else {
       if (window.b24form?.forms?.[0]) {
+        console.log("✅ Открываю форму");
         window.b24form.forms[0].open?.();
-        clearInterval(interval);
       }
-    }, 300);
-
-    const timeout = setTimeout(() => clearInterval(interval), 10000);
-
-    return () => {
-      clearInterval(interval);
-      clearTimeout(timeout);
-      window.b24form?.forms?.[0]?.close?.();
-    };
+    }
   }, [isVisible]);
 
   if (!isVisible) return null;
