@@ -11,35 +11,39 @@ import imageSectionTwoMob from "../assets/services/imageSectionTwoMobe_two.png";
 import imageSectionThreeMob from "../assets/services/imageSectionThreeMobe_two.png";
 import imageSectionFourMob from "../assets/services/imageSectionFourMobe_two.png";
 import { useTranslation } from "react-i18next";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { useLocation } from "react-router-dom";
+import { BitrixForm } from "../components/BitrixForm/BitrixForm";
 
 export const ServicesPage = () => {
-    const { t } = useTranslation();
-  
-    const location = useLocation(); // Получаем текущий URL
+  const { t } = useTranslation();
 
-    const scrollToSection = (id: string) => {
-      const element = document.getElementById(id);
-      if (element) {
-        element.scrollIntoView({ behavior: "smooth" });
-      }
-    };
-  
-    useEffect(() => {
-      // Извлекаем ID из хеша URL, например, #customs
-      const sectionId = location.hash.replace("#", "");
-  
-      // Если в URL есть хеш (например, #customs), прокручиваем до соответствующего раздела
-      if (sectionId) {
-        const timer = setTimeout(() => {
-          scrollToSection(sectionId);
-        }, 200); // Используем таймер, чтобы дождаться рендера страницы
-  
-        return () => clearTimeout(timer); // Очистка таймера при изменении хеша
-      }
-    }, [location]);  
-  
+  const location = useLocation();
+
+  const scrollToSection = (id: string) => {
+    const element = document.getElementById(id);
+    if (element) {
+      element.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
+  useEffect(() => {
+    const sectionId = location.hash.replace("#", "");
+    if (sectionId) {
+      const timer = setTimeout(() => {
+        scrollToSection(sectionId);
+      }, 200);
+
+      return () => clearTimeout(timer);
+    }
+  }, [location]);
+
+  const [isFormVisible, setFormVisible] = useState(false);
+
+  const handleButtonClick = () => {
+    setFormVisible(true);
+  };
+
   return (
     <>
       <nav className={styles.nav}>
@@ -47,13 +51,13 @@ export const ServicesPage = () => {
           onClick={() => scrollToSection("01")}
           className={styles.navButton}
         >
-           {t("navigation.customs")}
+          {t("navigation.customs")}
         </button>
         <button
           onClick={() => scrollToSection("02")}
           className={styles.navButton}
         >
-         {t("navigation.control")}
+          {t("navigation.control")}
         </button>
         <button
           onClick={() => scrollToSection("03")}
@@ -72,15 +76,15 @@ export const ServicesPage = () => {
       <div className={styles.wrapperNav}>
         <div className={styles.wrapperNavHome}> {t("breadcrumbs.home")}</div>
         <div className={styles.wrapperNavStrel}> - </div>
-        <div className={styles.wrapperNavNameLink}>{t("breadcrumbs.services")}</div>
+        <div className={styles.wrapperNavNameLink}>
+          {t("breadcrumbs.services")}
+        </div>
       </div>
 
       <section id="01" className={styles.container}>
         <div className={styles.customsWrapper}>
           <div className={styles.section}>
-            <div className={styles.title}>
-            {t("sections.customs.title")}
-            </div>
+            <div className={styles.title}>{t("sections.customs.title")}</div>
             <div className={styles.imgGridMobile}>
               <img
                 src={imageSectionOneMob}
@@ -89,25 +93,24 @@ export const ServicesPage = () => {
               />
             </div>
             <div className={styles.subTitle}>
-            {t("sections.customs.subtitle")}
+              {t("sections.customs.subtitle")}
             </div>
             <ul className={styles.ulContainer}>
+              <li className={styles.ulTitle}>{t("sections.points.customs")}</li>
               <li className={styles.ulTitle}>
-              {t("sections.points.customs")}
+                {t("sections.points.customs_declaration")}
               </li>
               <li className={styles.ulTitle}>
-              {t("sections.points.customs_declaration")}
+                {t("sections.points.customs_value")}
               </li>
               <li className={styles.ulTitle}>
-              {t("sections.points.customs_value")}
-              </li>
-              <li className={styles.ulTitle}>
-              {t("sections.points.outsourcing_foreign_trade")}
+                {t("sections.points.outsourcing_foreign_trade")}
               </li>
             </ul>
-            <a className={styles.linkStyle} href="#">
-            {t("sections.button")}
+            <a onClick={handleButtonClick} className={styles.linkStyle}>
+              {t("sections.button")}
             </a>
+            {isFormVisible && <BitrixForm isVisible={isFormVisible} />}
           </div>
 
           <div className={styles.imageBlock}>
@@ -136,18 +139,18 @@ export const ServicesPage = () => {
         <div className={styles.sectionTwo}>
           <div className={styles.title}>{t("sections.control.title")}</div>
           <div className={styles.subTitle}>
-          {t("sections.control.subtitle")}
+            {t("sections.control.subtitle")}
           </div>
           <ul className={styles.ulContainer}>
             <li className={styles.ulTitle}>
-            {t("sections.control.pointsOne")}
+              {t("sections.control.pointsOne")}
             </li>
             <li className={styles.ulTitle}>
-            {t("sections.control.pointsTwo")}
+              {t("sections.control.pointsTwo")}
             </li>
           </ul>
-          <a className={styles.linkStyle} href="#">
-          {t("sections.button")}
+          <a onClick={handleButtonClick} className={styles.linkStyle}>
+            {t("sections.button")}
           </a>
         </div>
         <div className={styles.imageBlockTwo}>
@@ -179,18 +182,18 @@ export const ServicesPage = () => {
           <div className={styles.flexDiv}>
             <div className={styles.title}>{t("sections.logistics.title")}</div>
             <div className={styles.subTitle}>
-            {t("sections.logistics.subtitle")}
+              {t("sections.logistics.subtitle")}
             </div>
             <ul className={styles.ulContainer}>
               <li className={styles.ulTitle}>
-              {t("sections.logistics.pointsOne")}
+                {t("sections.logistics.pointsOne")}
               </li>
               <li className={styles.ulTitle}>
-              {t("sections.logistics.pointsTwo")}
+                {t("sections.logistics.pointsTwo")}
               </li>
             </ul>
-            <a className={styles.linkStyle} href="#">
-            {t("sections.button")}
+            <a className={styles.linkStyle} onClick={handleButtonClick}>
+              {t("sections.button")}
             </a>
           </div>
         </div>
@@ -219,20 +222,23 @@ export const ServicesPage = () => {
           </div>
 
           <div className={styles.flexDivFour}>
-            <div className={styles.title}> {t("sections.certification.title")}</div>
+            <div className={styles.title}>
+              {" "}
+              {t("sections.certification.title")}
+            </div>
             <div className={styles.subTitle}>
-            {t("sections.certification.subtitle")}
+              {t("sections.certification.subtitle")}
             </div>
             <ul className={styles.ulContainer}>
               <li className={styles.ulTitle}>
-              {t("sections.certification.pointsOne")}
+                {t("sections.certification.pointsOne")}
               </li>
               <li className={styles.ulTitle}>
-              {t("sections.certification.pointsTwo")}
+                {t("sections.certification.pointsTwo")}
               </li>
             </ul>
-            <a className={styles.linkStyle} href="#">
-            {t("sections.button")}
+            <a className={styles.linkStyle} onClick={handleButtonClick}>
+              {t("sections.button")}
             </a>
           </div>
         </div>

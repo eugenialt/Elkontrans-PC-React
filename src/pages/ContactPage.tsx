@@ -22,10 +22,17 @@ import email from "../assets/footer/streamline_gmail.png";
 import inst from "../assets/footer/iconoir_instagram.png";
 import { Yandex } from "../components/ContactsSection/Yandex";
 import { useTranslation } from "react-i18next";
+import { useState } from "react";
+import { BitrixForm } from "../components/BitrixForm/BitrixForm";
 
 export const ContactPage = () => {
-    const { t } = useTranslation();
-  
+  const { t } = useTranslation();
+  const [isFormVisible, setFormVisible] = useState(false);
+
+  const handleButtonClick = () => {
+    setFormVisible(true);
+  };
+
   return (
     <>
       <div className={wrapperNav}>
@@ -62,7 +69,9 @@ export const ContactPage = () => {
             <div>
               <div className={label}>{t("sectionsContact.scheduleLabel")}</div>
               <div className={value}>{t("sectionsContact.scheduleWeek")}</div>
-              <div className={value}>{t("sectionsContact.scheduleWeekend")}</div>
+              <div className={value}>
+                {t("sectionsContact.scheduleWeekend")}
+              </div>
             </div>
           </div>
 
@@ -72,7 +81,10 @@ export const ContactPage = () => {
             <div className={valueNum}>+375 (44) 535-00-52</div>
           </div>
           <div className={labelTwo}>{t("sectionsContact.orOnline")}</div>
-          <button className={button}>{t("sectionsContact.submitButton")}</button>
+          <button onClick={handleButtonClick} className={button}>
+            {t("sectionsContact.submitButton")}
+          </button>
+          {isFormVisible && <BitrixForm isVisible={isFormVisible} />}
         </div>
 
         <div className={imageContBlock}>
@@ -80,7 +92,7 @@ export const ContactPage = () => {
         </div>
       </div>
       <div className={containerYan}>
-      <Yandex />
+        <Yandex />
       </div>
     </>
   );

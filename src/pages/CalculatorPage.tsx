@@ -3,6 +3,7 @@ import * as styles from "../shared/styles/calculatorpage.css";
 import logo from "../assets/calculator/logo.svg";
 import dutyRates from "../config/dutyRates.json";
 import { useTranslation } from "react-i18next";
+import { BitrixForm } from "../components/BitrixForm/BitrixForm";
 
 interface Result {
   dutyEUR: string;
@@ -66,6 +67,11 @@ export const CalculatorPage: React.FC = () => {
       vatBYN: vat.toFixed(2),
       totalBYN: total.toFixed(2),
     });
+  };
+  const [isFormVisible, setFormVisible] = useState(false);
+
+  const handleButtonClick = () => {
+    setFormVisible(true);
   };
 
   return (
@@ -165,7 +171,8 @@ export const CalculatorPage: React.FC = () => {
             <div className={styles.valueNum}>+375 (44) 535-00-52</div>
 
             <div className={styles.labelText}>{t("contactCalculator.orLeaveRequest")}</div>
-            <button className={styles.buttonTwo}>{t("contactCalculator.leaveRequestButton")}</button>
+            <button onClick={handleButtonClick} className={styles.buttonTwo}>{t("contactCalculator.leaveRequestButton")}</button>
+            {isFormVisible && <BitrixForm isVisible={isFormVisible} />}
           </div>
         </div>
       </section>
