@@ -7,7 +7,6 @@ import imageONE from "../assets/services/imageSectionOne_OneOne.svg";
 import {
   arrowButton,
   arrowNext,
-  bigButton,
   bigText,
   blockGrayFirsSection,
   blueColor,
@@ -65,6 +64,7 @@ import {
 } from "../shared/styles/homeStyles.css";
 import { useState } from "react";
 import { ContactsSection } from "../components/ContactsSection/ContactsSection";
+import { BitrixForm } from "../components/BitrixForm/BitrixForm";
 
 export const HomePage: React.FC = () => {
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
@@ -126,6 +126,7 @@ export const HomePage: React.FC = () => {
   const prev = () => {
     setIndex((prev) => (prev - 1 >= 0 ? prev - 1 : prev));
   };
+  const [isFormVisible, setIsFormVisible] = useState(false);
 
   return (
     <>
@@ -147,7 +148,10 @@ export const HomePage: React.FC = () => {
               <div className={blockGrayFirsSection}>
                 <div className={textGray}>{t("home.service_partner")}</div>
               </div>
-              <button className={bigButton}> {t("button.bid")}</button>
+              <button onClick={() => setIsFormVisible(true)}>
+                Открыть форму
+              </button>
+              <BitrixForm isVisible={isFormVisible} />
             </div>
           </div>
           <div className={secondBlockSection}>
