@@ -156,7 +156,7 @@ export const HomePage: React.FC = () => {
                 <div className={textGray}>{t("home.service_partner")}</div>
               </div>
               <button className={bigButton} onClick={handleButtonClick}>
-                ЗАКАЗАТЬ ЗВОНОК
+              {t("button.bid")}
               </button>
 
               {isFormVisible && <BitrixForm isVisible={isFormVisible} />}

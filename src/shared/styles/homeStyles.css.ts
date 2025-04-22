@@ -482,7 +482,7 @@ export const cardText = style({
 export const wrapper = style({
   overflow: "hidden",
   position: "relative",
-  padding: " 0 96px 125px 96px",
+  padding: " 116px 96px 125px 96px",
   backgroundColor: "#F5F5F5",
 
   "@media": {
@@ -496,7 +496,6 @@ export const heading = style({
   color: "#001AFF",
   fontWeight: 500,
   fontSize: 30,
-  padding: "116px 0px 66px 0px",
   "@media": {
     "screen and (max-width: 768px)": {
       padding:"0  ",
