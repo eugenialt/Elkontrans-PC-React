@@ -267,7 +267,7 @@ export const CalculatorPage: React.FC = () => {
                   checked={isPrivileged}
                   onChange={() => setIsPrivileged(!isPrivileged)}
                 />
-                {t("calculator.exemption")}
+                {t("calculatorTwo.exemption")}
               </label>
 
               <button className={button} onClick={calculate}>
