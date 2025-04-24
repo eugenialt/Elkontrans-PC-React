@@ -8,7 +8,6 @@ export const container = style({
   '@media': {
     'screen and (max-width: 768px)': {
       display: 'block',
-      padding: '1rem',
     },
   },
 });
@@ -69,7 +68,6 @@ export const subtitle = style({
 export const toggleGroup = style({
   display: 'flex',
   gap: '1rem',
-  marginBottom: '1rem',
 });
 
 // Стили для активного и неактивного таба
@@ -98,6 +96,9 @@ export const button = style({
     '&:hover': { backgroundColor: '#0F0ECF' },
     '&:disabled': { backgroundColor: '#C4C4C4', cursor: 'not-allowed' },
   },
+  '@media': {
+    'screen and (max-width: 768px)': { width:152},
+  },
 });
 
 // Поле ввода и селект
@@ -113,12 +114,12 @@ export const input = style({
   fontFamily: 'Moderustic',
   fontSize: 14,
   outline: 'none',
-  marginBottom: '1rem',
+
   selectors: {
     '&:focus': { boxShadow: '0 0 0 2px #1300FF' },
   },
   '@media': {
-    'screen and (max-width: 768px)': { fontSize: 12, marginBottom: '0.75rem' },
+    'screen and (max-width: 768px)': { fontSize: 10},
   },
 });
 
@@ -150,6 +151,12 @@ export const labelText = style({
   display: 'flex',
   alignItems: 'center',
   gap: '0.5rem',
+  '@media': {
+    'screen and (max-width: 768px)': {
+      fontSize:14,
+      marginTop:10
+    },
+  },
 });
 
 // Контейнер для чекбокса

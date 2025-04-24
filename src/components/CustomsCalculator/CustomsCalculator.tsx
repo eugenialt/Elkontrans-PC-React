@@ -116,7 +116,7 @@ export const CustomsCalculator: React.FC = () => {
   const [releaseDate, setReleaseDate] = useState("");
   const [price, setPrice] = useState("");
   const [engineVolume, setEngineVolume] = useState("");
-  const [isPrivileged,] = useState(false);
+   const [isPrivileged, setIsPrivileged] = useState(false);
   const [result, setResult] = useState<Result | null>(null);
   const { t } = useTranslation();
 
@@ -227,9 +227,13 @@ export const CustomsCalculator: React.FC = () => {
           onChange={(e) => setPrice(e.target.value)}
         />
 
-        <label className={radioLabel}>
-          <input type="radio" value="electric" />
-          {t("calculatorTwo.exemption")}
+        <label className={labelText}>
+          <input
+            type="checkbox"
+            checked={isPrivileged}
+            onChange={() => setIsPrivileged(!isPrivileged)}
+          />
+          {t("calculator.exemption")}
         </label>
 
         <button className={button} onClick={calculate}>
