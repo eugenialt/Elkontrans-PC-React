@@ -244,5 +244,25 @@
     "orLeaveRequest": "или оставьте заявку онлайн",
     "leaveRequestButton": "Оставить заявку"
   },
-  "ip": "ИП Lensy Studio"
+  "ip": "ИП Lensy Studio",
+  "calculatorTwo": {
+    "title": "Таможенный калькулятор",
+    "subtitle": "Рассчитайте стоимость растаможки",
+    "labelText": "Тип двигателя:",
+    "labelTextOne": "Авто растамаживает:",
+    "individual": "Физ. лицо",
+    "legal": "Юр. лицо",
+    "releaseDate": "Дата выпуска авто",
+    "lessThan3": "До 3 лет",
+    "between3And5": "От 3 до 5 лет",
+    "moreThan5": "Более 5 лет",
+    "priceEUR": "Стоимость (EUR)",
+    "engineVolume": "Объём двигателя (см³)",
+    "exemption": "Таможенная льгота (по Указу №140)",
+    "total": "Итоговая стоимость:",
+    "calculate": "Рассчитать",
+    "duty": "Таможенная пошлина",
+    "tp": "Топливо",
+    "el": "Электро"
+  }
 }

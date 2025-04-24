@@ -5,7 +5,7 @@
     "about": "About Us",
     "contacts": "Contacts",
     "calculator": "Calculator",
-     "menu": "Menu"
+    "menu": "Menu"
   },
   "home": {
     "all": "All",
@@ -248,5 +248,25 @@
     "orLeaveRequest": "or leave a request online",
     "leaveRequestButton": "Leave a request"
   },
-  "ip": "IP Lensy Studio"
+  "ip": "IP Lensy Studio",
+  "calculatorTwo": {
+    "title": "Customs Calculator",
+    "subtitle": "Calculate the cost of customs clearance",
+    "individual": "Individual",
+    "legal": "Legal entity",
+    "labelText": "Engine type:",
+    "labelTextOne": "Car clears customs:",
+    "releaseDate": "Car release date",
+    "lessThan3": "Up to 3 years",
+    "between3And5": "From 3 to 5 years",
+    "moreThan5": "More than 5 years",
+    "total": "Total cost:",
+    "priceEUR": "Price (EUR)",
+    "engineVolume": "Engine volume (cm³)",
+    "exemption": "Customs exemption 50%",
+    "calculate": "Calculate",
+    "duty": "Customs duty",
+    "tp": "Fuel",
+    "el": "Electro"
+  }
 }
