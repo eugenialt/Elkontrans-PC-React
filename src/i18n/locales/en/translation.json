@@ -98,7 +98,9 @@
     "title": "Our Contacts",
     "addressLabel": "Address:",
     "address": "Minsk",
-    "toAdress": "Timiryazeva Street, 114",
+    "toAdress": "Timiryazev street 114, office 3087",
+    "addressM": "Minsk district",
+    "toAdressTwo": "Slutskoe shosse 4, office 2",
     "workingHoursLabel": "Working Hours:",
     "workingHours": "Mon – Fri: 8:00 AM to 6:00 PM"
   },
@@ -148,8 +150,8 @@
     "control": {
       "title": "Control & Inspections",
       "subtitle": "Professional assistance during customs inspections and checks.",
-      "pointsOne": "Customs inspection – procedure organization and minimizing cargo delays.",
-      "pointsTwo": "Customs audit – document review and legality check to reduce risks."
+      "pointsOne": "Warehouse services – provision of responsible storage services.",
+      "pointsTwo": "Recycling fee - calculation of the amount and customs clearance."
     },
     "button": "Get a Quote",
     "logistics": {

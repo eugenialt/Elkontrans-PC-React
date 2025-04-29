@@ -15,8 +15,11 @@ export const wrapper = style({
 
 export const info = style({
   flex: "1",
-  maxWidth: "320px",
 });
+
+export const divAdd = style ({
+  padding:"0 0 20px 0"
+})
 
 export const title = style({
   fontFamily: "Moderustic",

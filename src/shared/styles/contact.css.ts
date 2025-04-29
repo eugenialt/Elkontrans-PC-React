@@ -58,8 +58,21 @@ export const label = style({
   },
 });
 
+export const valueOne = style({
+  fontSize: 19,
+  fontWeight: 400,
+  marginBottom: 10,
+  color: "#1F1F1F",
+  fontFamily: "Moderustic",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      fontSize:14,
+    },
+  },
+});
+
 export const value = style({
-  fontSize: 20,
+  fontSize: 19,
   fontWeight: 400,
   color: "#1F1F1F",
   marginBottom: 24,
@@ -176,7 +189,7 @@ export const imageContBlock = style({
 
 export const imageContImg = style({
   width:885,
-  height:1096,
+  height:1120,
   "@media": {
   "screen and (min-width: 1480px)": {
      width:1300

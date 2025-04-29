@@ -16,6 +16,7 @@ import {
   containerYan,
   imageContBlock,
   imageContImg,
+  valueOne,
 } from "../shared/styles/contact.css";
 import picture from "../assets/kontacts/pic.png";
 import email from "../assets/footer/streamline_gmail.png";
@@ -64,7 +65,8 @@ export const ContactPage = () => {
             <div className={heading}>{t("sectionsContact.addressHeader")}</div>
             <div>
               <div className={label}>{t("sectionsContact.addressLabel")}</div>
-              <div className={value}>{t("sectionsContact.addressValue")}</div>
+              <div className={valueOne}>{t("sectionsContact.addressValue")}</div>
+              <div className={value}>{t("sectionsContact.addressValueTwo")}</div>
             </div>
             <div>
               <div className={label}>{t("sectionsContact.scheduleLabel")}</div>
