@@ -116,7 +116,7 @@ export const CustomsCalculator: React.FC = () => {
   const [releaseDate, setReleaseDate] = useState("");
   const [price, setPrice] = useState("");
   const [engineVolume, setEngineVolume] = useState("");
-   const [isPrivileged, setIsPrivileged] = useState(false);
+  const [isPrivileged, setIsPrivileged] = useState(false);
   const [result, setResult] = useState<Result | null>(null);
   const { t } = useTranslation();
 
@@ -212,11 +212,11 @@ export const CustomsCalculator: React.FC = () => {
       <div className={rightPanel}>
         <div className={labelText}>{t("calculatorTwo.labelText")}</div>
         <label className={radioLabel}>
-          <input type="radio" value="fuel" />
+          <input type="radio" name="vehicleType" value="fuel" />
           {t("calculatorTwo.tp")}
         </label>
         <label className={radioLabel}>
-          <input type="radio" value="electric" />
+          <input type="radio" name="vehicleType" value="electric" />
           {t("calculatorTwo.el")}
         </label>
         <input
