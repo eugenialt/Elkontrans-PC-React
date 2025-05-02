@@ -69,7 +69,7 @@ export const containerToblockGrayFirsSection = style({
       padding: "0 16px",
       gap: 10,
     },
-    "screen and (min-width: 1480px)": {
+    "screen and (min-width: 1600px)": {
       padding:"0 80px 0 56px  "
     },
   },
@@ -609,7 +609,7 @@ export const navButtons = style({
 
 export const arrowButton = style({
   width: "56px",
-  height: "56px",
+  height: "62px",
   borderRadius: "50%",
   display: "flex",
   alignItems: "center",

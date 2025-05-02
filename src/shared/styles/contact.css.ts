@@ -191,7 +191,7 @@ export const imageContImg = style({
   width:885,
   height:1120,
   "@media": {
-  "screen and (min-width: 1480px)": {
+  "screen and (min-width: 1600px)": {
      width:1300
     },
   }

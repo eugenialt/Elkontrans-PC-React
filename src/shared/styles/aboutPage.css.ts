@@ -165,7 +165,7 @@ export const imgGridMobile = style({
 //Section Three
 
 export const flexDivFour = style({
-  padding: "65px 42px 65px 96px",
+  padding: "45px 42px 45px 96px",
   border: "1px solid #1F1F1F",
   borderRadius: 24,
   display: "flex",

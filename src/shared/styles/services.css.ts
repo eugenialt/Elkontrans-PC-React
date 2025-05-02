@@ -264,7 +264,6 @@ export const imageBlock = style({
 
 export const imageBlockTwo = style({
   display: "flex",
-  flexDirection: "column",
   gap: "20px",
   width: "50%",
 
@@ -272,15 +271,12 @@ export const imageBlockTwo = style({
     "screen and (max-width: 768px)": {
       display:"none"
     },
-    "screen and (min-width: 1480px)": {
-     
-    },
+
   },
 });
 
 export const imgLarge = style({
   height: "auto",
-  borderRadius: "12px",
   objectFit: "cover",
 });
 
@@ -315,7 +311,7 @@ export const imgSmall = style({
   borderRadius: "12px",
   objectFit: "cover",
   "@media": {
-  "screen and (min-width: 1480px)": {
+  "screen and (min-width: 1600px)": {
       width:414,
       height:200,
     },
@@ -338,7 +334,7 @@ export const imgSmallFour = style({
 });
 
 export const flexDiv = style({
-  padding: "0 4px 0 51px",
+  padding: "0 50px",
   backgroundColor: "#F5F5F5",
   height: 700,
   borderRadius: 24,
@@ -356,7 +352,7 @@ export const flexDiv = style({
 });
 
 export const flexDivFour = style({
-  padding: "0 4px 0 51px",
+  padding: "0 50px",
   border: "1px solid #1F1F1F",
   height: 640,
   borderRadius: 24,
@@ -369,7 +365,7 @@ export const flexDivFour = style({
       border:"none",
       padding:"44px 20px",
     },
-    "screen and (min-width: 1480px)": {
+    "screen and (min-width: 1600px)": {
      padding:"72px 157px",
      height:487
     },

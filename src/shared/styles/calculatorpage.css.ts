@@ -166,7 +166,7 @@ export const flexDivFour = style({
     "screen and (max-width: 768px)": {
       width:"auto"
     },
-    "screen and (min-width: 1480px)": {
+    "screen and (min-width: 1600px)": {
     width:"45%",
     },
   },
@@ -174,7 +174,7 @@ export const flexDivFour = style({
 
 export const containerThree = style({
   display: "flex",
-  gap: 290,
+  gap: 240,
   padding: "0 0 126px 0",
   "@media": {
     "screen and (max-width: 768px)": {
