@@ -2,7 +2,7 @@ import { style } from "@vanilla-extract/css";
 
 export const wrapper = style({
   display: "flex",
-  padding: "0px 96px 40px 96px",
+  padding: "0px 96px 10px 96px",
   gap: "40px",
 
   "@media": {
@@ -218,3 +218,10 @@ export const icons = style({
     },
   },
 });
+
+export const lensySt = style({
+  color:"#828282",
+  display:"flex",
+  justifyContent:"center",
+  fontSize:14
+})

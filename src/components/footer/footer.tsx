@@ -15,6 +15,7 @@ export const Footer = () => {
     window.scrollTo(0, 0); 
   };
   return (
+    <div className="">
     <footer className={styles.wrapper}>
       <div className={styles.left}>
         <div className={styles.logo}>
@@ -102,5 +103,7 @@ export const Footer = () => {
         </div>
       </div>
     </footer>
+     <p className={styles.lensySt}>© Made by Lensi Studio</p>
+    </div>
   );
 };

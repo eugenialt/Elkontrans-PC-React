@@ -317,7 +317,7 @@ export const toggleGroup = style({
 export const activeButton = style({
   backgroundColor: '#1b18cb',
   color: '#FFFFFF',
-  padding: '8px 16px',
+  padding: '8px 26px',
   borderRadius: 48,
   border: 'none',
   fontFamily: 'Moderustic',
