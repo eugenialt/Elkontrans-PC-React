@@ -24,6 +24,7 @@ export const middlePanel = style({
   display: 'flex',
   flexDirection: 'column',
   gap: '1rem',
+  alignItems:"flex-start"
 });
 
 // Правая панель: параметры и результат
@@ -67,37 +68,59 @@ export const subtitle = style({
 // Группа переключателей (физ/юр, тип двигателя)
 export const toggleGroup = style({
   display: 'flex',
-  gap: '1rem',
+  gap: 8,
+  flexDirection: 'column',
+  alignItems:"flex-start",
 });
 
 // Стили для активного и неактивного таба
 export const activeButton = style({
   backgroundColor: '#1b18cb',
   color: '#FFFFFF',
-  padding: '0.5rem 1rem',
-  borderRadius: '14px',
+  padding: '8px 16px',
+  borderRadius: 48,
   border: 'none',
   fontFamily: 'Moderustic',
+  fontSize:20,
+  fontWeight: 300,
+  '@media': {
+    'screen and (max-width: 768px)': {
+      fontSize:15,
+    },
+  },
+});
+
+export const activeButtonRass = style({
+  backgroundColor: '#1b18cb',
+  color: '#FFFFFF',
+  padding: '17px 60px',
+  borderRadius: 48,
+  border: 'none',
+  fontFamily: 'Moderustic',
+  fontSize:20,
   fontWeight: 500,
+  '@media': {
+    'screen and (max-width: 768px)': {
+      fontSize:15,
+      padding:"10px 35px"
+    },
+  },
 });
 
 export const button = style({
-  backgroundColor: '#1300FF',
-  color: '#FFFFFF',
-  padding: '0.5rem 1rem',
-  borderRadius: '12px',
-  border: 'none',
+  backgroundColor: '#FFFFFF',
+  color: '#1F1F1F',
+  padding: '8px 16px',
+  borderRadius: 48,
+  border: "1px solid #828282",
   fontFamily: 'Moderustic',
-  fontWeight: 500,
-  fontSize: 16,
+  fontSize:20,
+  fontWeight: 300,
   cursor: 'pointer',
-  marginTop: 'auto',
-  selectors: {
-    '&:hover': { backgroundColor: '#0F0ECF' },
-    '&:disabled': { backgroundColor: '#C4C4C4', cursor: 'not-allowed' },
-  },
   '@media': {
-    'screen and (max-width: 768px)': { width:152},
+    'screen and (max-width: 768px)': {
+      fontSize:15,
+    },
   },
 });
 
@@ -146,7 +169,7 @@ export const radioLabel = style({
 export const labelText = style({
   fontFamily: 'Moderustic',
   fontSize: 20,
-  fontWeight: 400,
+  fontWeight: 300,
   color: '#1F1F1F',
   display: 'flex',
   alignItems: 'center',
@@ -166,6 +189,11 @@ export const checkboxContainer = style({
   gap: '0.5rem',
 });
 
+export const check = style({
+  border:"1px solid #828282",
+  borderRadius:2,
+})
+
 // Блок результата
 export const resultContainer = style({
   display: "flex",
@@ -174,13 +202,15 @@ export const resultContainer = style({
 });
 
 export const resultLabel = style({
-  fontSize: "24px",
-  fontWeight: 700,
+  fontSize: 27,
+  fontWeight: 500,
+  padding:"0 0 14px 0"
 });
 
 export const resultValue = style({
   fontSize: "20px",
-  fontWeight: 700,
-  color: "blue",
+  fontWeight: 500,
+  color: "#1B18CB",
+  fontFamily:"Unbounded",
   textDecoration: "underline",
 });

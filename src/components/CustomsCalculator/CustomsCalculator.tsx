@@ -2,7 +2,9 @@ import React, { useState } from "react";
 import { useTranslation } from "react-i18next";
 import {
   activeButton,
+  activeButtonRass,
   button,
+  check,
   container,
   input,
   labelText,
@@ -205,6 +207,9 @@ export const CustomsCalculator: React.FC = () => {
           </option>
           <option value="moreThan5">{t("calculatorTwo.moreThan5")}</option>
         </select>
+        <button className={activeButtonRass} onClick={calculate}>
+          {t("calculatorTwo.calculate")}
+        </button>
       </div>
 
       {/* Правая панель: дополнительные поля и результат */}
@@ -230,24 +235,23 @@ export const CustomsCalculator: React.FC = () => {
         <label className={labelText}>
           <input
             type="checkbox"
+            className={check}
             checked={isPrivileged}
             onChange={() => setIsPrivileged(!isPrivileged)}
           />
           {t("calculatorTwo.exemption")}
         </label>
 
-        <button className={button} onClick={calculate}>
-          {t("calculatorTwo.calculate")}
-        </button>
 
         <div className={rightPanel}>
-          {result && (
+         
+        </div>
+        {result && (
             <div className={resultContainer}>
               <div className={resultLabel}>{t("calculatorTwo.total")}</div>
               <div className={resultValue}>{result.dutyEUR} EUR</div>
             </div>
           )}
-        </div>
       </div>
     </div>
   );

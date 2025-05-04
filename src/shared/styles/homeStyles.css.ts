@@ -609,7 +609,7 @@ export const navButtons = style({
 
 export const arrowButton = style({
   width: "56px",
-  height: "62px",
+  height: "58px",
   borderRadius: "50%",
   display: "flex",
   alignItems: "center",

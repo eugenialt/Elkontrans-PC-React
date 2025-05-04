@@ -3,20 +3,7 @@ import * as styles from "../shared/styles/calculatorpage.css";
 import logo from "../assets/calculator/logo.svg";
 import { useTranslation } from "react-i18next";
 import { BitrixForm } from "../components/BitrixForm/BitrixForm";
-import {
-  activeButton,
-  button,
-  container,
-  input,
-  labelText,
-  middlePanel,
-  radioLabel,
-  resultContainer,
-  resultLabel,
-  resultValue,
-  rightPanel,
-  toggleGroup,
-} from "../shared/styles/calculator.css";
+
 
 interface Result {
   dutyEUR: string;
@@ -182,111 +169,103 @@ export const CalculatorPage: React.FC = () => {
       </div>
 
       <section id="certification" className={styles.containerThree}>
-        <div className={styles.container}>
+        <div className={styles.containerone}>
           <div className={styles.leftPanel}>
             <div className={styles.title}>{t("calculatorPage.title")}</div>
             <div className={styles.subtitle}>
               {t("calculatorPage.subtitle")}
             </div>
-          </div>
-
-          <div className={styles.rightPanel}>
-            <div className={container}>{/* Левая панель: заголовок */}</div>
-
-            {/* Средняя панель: форма */}
-            <div className={middlePanel}>
-              <div className={labelText}>{t("calculatorTwo.labelTextOne")}</div>
-              <div className={toggleGroup}>
-                <button
-                  className={
-                    subjectType === "individual" ? activeButton : button
-                  }
-                  onClick={() => setSubjectType("individual")}
-                >
-                  {t("calculatorTwo.individual")}
-                </button>
-                <button
-                  className={subjectType === "legal" ? activeButton : button}
-                  onClick={() => setSubjectType("legal")}
-                >
-                  {t("calculatorTwo.legal")}
-                </button>
-              </div>
-
-              <input
-                className={input}
-                type="number"
-                value={engineVolume}
-                onChange={(e) => setEngineVolume(e.target.value)}
-                placeholder={t("calculatorTwo.engineVolume")}
-              />
-
-              <select
-                className={input}
-                value={releaseDate}
-                onChange={(e) => setReleaseDate(e.target.value)}
-              >
-                <option value="" disabled selected hidden>
-                  {t("calculatorTwo.releaseDate")}
-                </option>
-                <option value="lessThan3">
-                  {t("calculatorTwo.lessThan3")}
-                </option>
-                <option value="between3And5">
-                  {t("calculatorTwo.between3And5")}
-                </option>
-                <option value="moreThan5">
-                  {t("calculatorTwo.moreThan5")}
-                </option>
-              </select>
             </div>
 
-            {/* Правая панель: дополнительные поля и результат */}
-
-            <div className={rightPanel}>
-              <div className={labelText}>{t("calculatorTwo.labelText")}</div>
-              <label className={radioLabel}>
-                <input type="radio" value="fuel" />
-                {t("calculatorTwo.tp")}
-              </label>
-              <label className={radioLabel}>
-                <input type="radio" value="electric" />
-                {t("calculatorTwo.el")}
-              </label>
-              <input
-                placeholder={t("calculatorTwo.priceEUR")}
-                className={input}
-                type="number"
-                value={price}
-                onChange={(e) => setPrice(e.target.value)}
-              />
-
-              <label className={labelText}>
-                <input
-                  type="checkbox"
-                  checked={isPrivileged}
-                  onChange={() => setIsPrivileged(!isPrivileged)}
-                />
-                {t("calculatorTwo.exemption")}
-              </label>
-
-              <button className={button} onClick={calculate}>
-                {t("calculatorTwo.calculate")}
-              </button>
-
-              <div className={rightPanel}>
-                {result && (
-                  <div className={resultContainer}>
-                    <div className={resultLabel}>
-                      {t("calculatorTwo.total")}
-                    </div>
-                    <div className={resultValue}>{result.dutyEUR} EUR</div>
+          <div className={styles.container}>
+                {/* Средняя панель: форма */}
+                <div className={styles.middlePanel}>
+                  <div className={styles.labelText}>{t("calculatorTwo.labelTextOne")}</div>
+                  <div className={styles.toggleGroup}>
+                    <button
+                      className={subjectType === "individual" ? styles.activeButton : styles.button}
+                      onClick={() => setSubjectType("individual")}
+                    >
+                      {t("calculatorTwo.individual")}
+                    </button>
+                    <button
+                      className={subjectType === "legal" ? styles.activeButton : styles.button}
+                      onClick={() => setSubjectType("legal")}
+                    >
+                      {t("calculatorTwo.legal")}
+                    </button>
                   </div>
-                )}
+          
+                  <input
+                    className={styles.input}
+                    type="number"
+                    value={engineVolume}
+                    onChange={(e) => setEngineVolume(e.target.value)}
+                    placeholder={t("calculatorTwo.engineVolume")}
+                  />
+          
+                  <select
+                    className={styles.input}
+                    value={releaseDate}
+                    onChange={(e) => setReleaseDate(e.target.value)}
+                  >
+                    <option value="" disabled selected hidden>
+                      {t("calculatorTwo.releaseDate")}
+                    </option>
+                    <option value="lessThan3">{t("calculatorTwo.lessThan3")}</option>
+                    <option value="between3And5">
+                      {t("calculatorTwo.between3And5")}
+                    </option>
+                    <option value="moreThan5">{t("calculatorTwo.moreThan5")}</option>
+                  </select>
+                  <button className={styles.activeButtonRass} onClick={calculate}>
+                    {t("calculatorTwo.calculate")}
+                  </button>
+                </div>
+          
+                {/* Правая панель: дополнительные поля и результат */}
+          
+                <div className={styles.rightPanel}>
+                  <div className={styles.labelText}>{t("calculatorTwo.labelText")}</div>
+                  <label className={styles.radioLabel}>
+                    <input type="radio" name="vehicleType" value="fuel" />
+                    {t("calculatorTwo.tp")}
+                  </label>
+                  <label className={styles.radioLabel}>
+                    <input type="radio" name="vehicleType" value="electric" />
+                    {t("calculatorTwo.el")}
+                  </label>
+                  <input
+                    placeholder={t("calculatorTwo.priceEUR")}
+                    className={styles.input}
+                    type="number"
+                    value={price}
+                    onChange={(e) => setPrice(e.target.value)}
+                  />
+          
+                  <label className={styles.labelText}>
+                    <input
+                      type="checkbox"
+                      className={styles.check}
+                      checked={isPrivileged}
+                      onChange={() => setIsPrivileged(!isPrivileged)}
+                    />
+                    {t("calculatorTwo.exemption")}
+                  </label>
+          
+          
+                  <div className={styles.rightPanel}>
+                   
+                  </div>
+                  {result && (
+                      <div className={styles.resultContainer}>
+                        <div className={styles.resultLabel}>{t("calculatorTwo.total")}</div>
+                        <div className={styles.resultValue}>{result.dutyEUR} EUR</div>
+                      </div>
+                    )}
+                </div>
               </div>
-            </div>
-          </div>
-        </div>
+              </div>
 
         <div className={styles.rightPanel}>
           <div className={styles.flexDivFour}>
