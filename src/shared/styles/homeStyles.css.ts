@@ -346,7 +346,7 @@ export const fourSectionServices = style({
 });
 export const fourSectionServicesContainerMain = style({
   display: "flex",
-  gap: 290,
+  gap: 235,
   padding: "0 0 72px",
   alignItems: "flex-start",
   "@media": {
