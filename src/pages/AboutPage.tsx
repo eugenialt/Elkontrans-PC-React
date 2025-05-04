@@ -1,6 +1,6 @@
 import * as styles from "../shared/styles/aboutPage.css";
 import imageSectionOne from "../assets/about/imageSectionOne_one.png";
-import imageSectionTwoTwo from "../assets/about/imageSectionTwo_one.png";
+import imageSectionTwoTwo from "../assets/about//imageSectionTwo_one.svg";
 import imageSetionOneMob from "../assets/about/imageSectionOnePhone_one.png";
 import { useTranslation } from "react-i18next";
 
@@ -66,6 +66,14 @@ export const AboutPage = () => {
           </ul>
         </div>
       </section>
+
+      <div className={styles.imgGridMobileTwo}>
+          <img
+            src={imageSectionTwoTwo}
+            className={styles.imgSmallMobTwo}
+            alt="Текст"
+          />
+        </div>
 
       <section className={styles.homeSecondSection}>
         <div className={styles.imageContainer}>

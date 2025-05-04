@@ -165,6 +165,24 @@ export const imgGridMobile = style({
   },
 });
 
+export const imgSmallMobTwo = style({
+  height: 204,
+  objectFit: "cover",
+  width:350,
+  borderRadius:24,
+});
+
+export const imgGridMobileTwo = style({
+  display: "none",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      display: "flex",
+      marginBottom: 44,
+      justifyContent:"center"
+    },
+  },
+});
+
 //Section Three
 
 export const flexDivFour = style({
@@ -189,7 +207,7 @@ export const containerThree = style({
   gap: 23,
   "@media": {
     "screen and (max-width: 768px)": {
-      padding: "44px 20px",
+      padding: "44px 20px 20px 20px",
       display: "block",
     },
   },
