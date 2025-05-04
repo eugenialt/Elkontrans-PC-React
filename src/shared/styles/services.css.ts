@@ -20,7 +20,7 @@ export const containerTwo = style({
   gap: 23,
   "@media": {
     "screen and (max-width: 768px)": {
-      padding:"44px 20px",
+      padding:"20px 20px 44px 20px",
       display:"block"
     },
   },
@@ -33,11 +33,16 @@ export const containerThree = style({
   gap: 23,
   "@media": {
     "screen and (max-width: 768px)": {
-      padding:"0 20px",
+      padding:"0",
       display:"block"
     },
   },
 });
+
+export const imgSmallOne = style({
+  width:"100%",
+  marginBottom:44,
+})
 
 export const nav = style({
   display: "flex",
@@ -124,7 +129,7 @@ export const sectionTwo = style({
   "@media": {
     "screen and (max-width: 768px)": {
       width: "100%",
-      padding: "24px 0",
+      padding: " 0",
     },
   },
 });
@@ -226,6 +231,11 @@ export const ulDivContainer = style({});
 export const linkStyle = style({
   fontSize: 14,
   color: "#828282",
+  "@media": {
+    "screen and (max-width: 768px)": {
+      fontSize:12,
+    },
+  },
 });
 
 export const sectionTitle = style({
@@ -290,7 +300,6 @@ export const imgGridMobile = style({
     "@media": {
     "screen and (max-width: 768px)": {
         display:"block",
-        marginBottom:24,
     },
   },
 })

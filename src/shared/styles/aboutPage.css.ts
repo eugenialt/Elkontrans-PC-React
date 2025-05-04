@@ -10,7 +10,7 @@ export const ContainerTologo = style({
   gap: 180,
   "@media": {
     "screen and (max-width: 768px)": {
-      padding: "0 20px 20px 20px ",
+      padding: "0 20px 44px 20px ",
       display: "block",
     },
   },
@@ -28,6 +28,8 @@ export const subTitlelogo = style({
   "@media": {
     "screen and (max-width: 768px)": {
       fontSize: 14,
+      color:"#000000",
+      fontFamily:"Moderustic"
     },
   },
 });
@@ -47,7 +49,8 @@ export const logoTextDiscr = style({
   color: "#828282",
   "@media": {
     "screen and (max-width: 768px)": {
-      fontSize: 14,
+      fontSize: 12,
+      color:"#828282"
     },
   },
 });
@@ -98,7 +101,7 @@ export const sectionTwo = style({
 
   "@media": {
     "screen and (max-width: 768px)": {
-      padding: "24px 20px"
+      padding: "24px 20px 44px 20px"
     },
   },
 });
@@ -129,7 +132,7 @@ export const subTitle = style({
   fontFamily: "Moderustic",
   "@media": {
     "screen and (max-width: 768px)": {
-      fontSize: 10,
+      fontSize: 14,
       width: "100%",
     },
   },

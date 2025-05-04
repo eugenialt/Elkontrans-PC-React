@@ -245,7 +245,7 @@ export const ServicesPage = () => {
         <div className={styles.imgGridMobile}>
           <img
             src={imageSectionFourMob}
-            className={styles.imgSmall}
+            className={styles.imgSmallOne}
             alt="Текст"
           />
         </div>
