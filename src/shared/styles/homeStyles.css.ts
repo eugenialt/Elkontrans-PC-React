@@ -141,11 +141,6 @@ export const firstBlockSection = style({
   display: "flex",
   flexDirection: "column",
   "@media": {
-  "screen and (min-width: 1900px)": {
-      flex:"none",
-      width:930,
-      height:825,
-    },
   },
 });
 
@@ -201,9 +196,7 @@ export const overlayBox = style({
       padding:24,
       width:"80%",
     },
-    "screen and (min-width: 1900px)": {
-      top:"12%"
-    },
+
   
   },
 });
