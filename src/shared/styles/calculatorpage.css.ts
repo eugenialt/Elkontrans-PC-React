@@ -67,9 +67,6 @@ export const flexDivFour = style({
     "screen and (max-width: 768px)": {
       width:"auto"
     },
-    "screen and (min-width: 1600px)": {
-    width:"45%",
-    },
   },
 });
 
@@ -285,6 +282,9 @@ export const rightPanel = style({
   '@media': {
     'screen and (max-width: 768px)': {
 width:"100%"    },
+'screen and (min-width: 1700px)': {
+      width:"37%"
+    },
   },
 });
 

@@ -24,6 +24,9 @@ export const contactBlock = style({
     "screen and (max-width: 768px)": {
       padding:"44px 20px"
     },
+    "screen and (min-width: 1800px)": {
+      padding:"10px 96px 0px 96px"
+    },
   },
 });
 

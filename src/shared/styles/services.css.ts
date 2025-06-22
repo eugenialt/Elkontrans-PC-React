@@ -131,6 +131,9 @@ export const sectionTwo = style({
       width: "100%",
       padding: " 0",
     },
+    "screen and (min-width: 1800px)": {
+      width:"auto",
+    },
   },
 });
 
@@ -356,6 +359,9 @@ export const flexDiv = style({
       padding:"44px 20px",
       display:"block",
       height:210,
+    },
+    "screen and (min-width: 1600px)": {
+    height:"740px"
     },
   },
 });

@@ -155,12 +155,13 @@ export const HomePage: React.FC = () => {
               <div className={blockGrayFirsSection}>
                 <div className={textGray}>{t("home.service_partner")}</div>
               </div>
-              <button className={bigButton} onClick={handleButtonClick}>
+              
+            </div>
+            <button className={bigButton} onClick={handleButtonClick}>
               {t("button.bid")}
               </button>
 
-              {isFormVisible && <BitrixForm isVisible={isFormVisible} />}
-            </div>
+              {isFormVisible && <BitrixForm isVisible={isFormVisible} />} 
           </div>
           <div className={secondBlockSection}>
             <img

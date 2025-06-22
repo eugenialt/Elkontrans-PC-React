@@ -28,9 +28,9 @@ export const secondBlockFotoFirst = style({
     "screen and (max-width: 768px)": {
       width:"100%",
     },
-    "screen and (min-width: 1900px)": {
-      width:780,
-      height:830,
+    "screen and (min-width: 1800px)": {
+      width:600,
+      height:700,
     },
   
   },
@@ -89,9 +89,9 @@ export const blockGrayFirsSection = style({
     "screen and (max-width: 768px)": {
       marginBottom: 15,
     },
-    "screen and (min-width: 1900px)": {
-      width:239,
-      height:112
+    "screen and (min-width: 1800px)": {
+      width:258,
+      height:132
     },
   },
 });
@@ -105,7 +105,7 @@ export const textGray = style({
     "screen and (max-width: 768px)": {
       fontSize:12,
     },
-    "screen and (min-width: 1900px)": {
+    "screen and (min-width: 1800px)": {
       fontSize:20
     },
   },
@@ -121,11 +121,13 @@ export const bigButton = style({
   borderRadius: 100,
   borderColor: "transparent",
   cursor:"pointer",
+  margin:"0 56px",
   "@media": {
     "screen and (max-width: 768px)": {
       width:186,
       height:33,
       fontSize:14,
+      margin:"0 auto"
     },
   },
 });
@@ -413,8 +415,8 @@ export const grid = style({
      display:"block",
      padding:0, 
     },
-    "screen and (min-width: 1900px)": {
-      padding: "0 0 0 680px",    },
+    "screen and (min-width: 1800px)": {
+    gridTemplateColumns:"repeat(3, 400px)"    },
   },
 });
 

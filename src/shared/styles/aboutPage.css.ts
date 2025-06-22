@@ -13,6 +13,9 @@ export const ContainerTologo = style({
       padding: "0 20px 44px 20px ",
       display: "block",
     },
+    "screen and (min-width: 1600px)": {
+     gap:545
+    },
   },
 });
 
@@ -196,6 +199,9 @@ export const flexDivFour = style({
     "screen and (max-width: 768px)": {
       border: "none",
       padding: "0px 20px",
+    },
+    "screen and (min-width: 1800px)": {
+      padding: "120px 42px 71px 96px",
     },
   },
 });
