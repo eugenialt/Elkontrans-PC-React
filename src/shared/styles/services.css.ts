@@ -147,9 +147,6 @@ export const sectionThree = style({
     "screen and (max-width: 768px)": {
       padding:0
     },
-    "screen and (min-width: 1900px)": {
-      gap:238
-    },
   },
 });
 
@@ -284,7 +281,9 @@ export const imageBlockTwo = style({
     "screen and (max-width: 768px)": {
       display:"none"
     },
-
+    "screen and (mшт-width: 1900px)": {
+      width:"auto"
+    },
   },
 });
 
@@ -362,6 +361,9 @@ export const flexDiv = style({
     },
     "screen and (min-width: 1600px)": {
     height:"740px"
+    },
+        "screen and (min-width: 1900px)": {
+    height:"785px"
     },
   },
 });

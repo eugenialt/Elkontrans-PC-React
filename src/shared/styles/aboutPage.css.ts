@@ -16,6 +16,9 @@ export const ContainerTologo = style({
     "screen and (min-width: 1600px)": {
      gap:545
     },
+    "screen and (min-width: 1900px)": {
+     gap:639
+    },
   },
 });
 
