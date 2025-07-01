@@ -67,6 +67,7 @@ import { useState } from "react";
 import { ContactsSection } from "../components/ContactsSection/ContactsSection";
 import { BitrixForm } from "../components/BitrixForm/BitrixForm";
 import { useNavigate } from "react-router-dom";
+import { HelmetProvider } from "react-helmet-async";
 
 export const HomePage: React.FC = () => {
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
@@ -137,6 +138,13 @@ export const HomePage: React.FC = () => {
 
   return (
     <>
+    <HelmetProvider>
+       <title>Таможенные услуги </title>
+       <meta
+          name="description"
+          content="Профессиональные таможенные услуги, оформление грузов, логистика и сопровождение."
+        />
+        <meta name="keywords" content="ельконтранс, elkontrans, транспортная компания, логистика, грузоперевозки Беларусь, логистика Минск, logistics Belarus, transport company Belarus"></meta>
       <section className={homeSection}>
         <div className={firstSectionContainer}>
           <div className={firstBlockSection}>
@@ -310,6 +318,7 @@ export const HomePage: React.FC = () => {
       <section>
         <ContactsSection />
       </section>
+      </HelmetProvider>
     </>
   );
 };
